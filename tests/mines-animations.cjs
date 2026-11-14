@@ -1,0 +1,193 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const acorn = require('../.hoplite/animation-tools/node_modules/acorn');
+const { chromium } = require('../.hoplite/animation-tools/node_modules/playwright');
+
+const file = process.argv[2] || 'popper-larp-animation-fixed.user.js';
+const source = fs.readFileSync(file, 'utf8');
+const ast = acorn.parse(source, { ecmaVersion: 'latest' });
+const declarations = new Map();
+function collect(node) {
+  if (!node || typeof node !== 'object') return;
+  if (node.type === 'FunctionDeclaration') declarations.set(node.id.name, source.slice(node.start, node.end));
+  if (node.type === 'VariableDeclaration') {
+    for (const entry of node.declarations) {
+      if (entry.id.type === 'Identifier') declarations.set(entry.id.name, `${node.kind} ${source.slice(entry.start, entry.end)};`);
+    }
+  }
+  for (const value of Object.values(node)) {
+    if (Array.isArray(value)) value.forEach(collect);
+    else if (value && typeof value === 'object') collect(value);
+  }
+}
+collect(ast);
+const names = [
+ 'ATHR_ORIGINAL_GEM_LOTTIE_DATA', 'ATHR_ORIGINAL_MINE_LOTTIE_DATA', 'ATHR_LOTTIE_ENGINE',
+ 'athrOriginalData', 'athrOriginalPlayers', 'athrAnimationCleanupObserver',
+ 'getATHROriginalAnimationData', 'destroyATHROriginalAnimations', 'freezeATHROriginalAnimation', 'mountATHROriginalAnimation',
+ 'ATHR_GEM_CLICKED_MARKUP', 'ATHR_GEM_RESULT_MARKUP', 'ATHR_MINE_INLINE_SVG', 'ATHR_MINE_RESULT_MARKUP',
+ 'athrGemClipSequence', 'getUniqueGemMarkup',
+ 'getPopperMinesBoard', 'getPopperMinesTiles',
+ 'WIGGLE_THRESHOLD_BY_MINES', 'getWiggleClickThreshold', 'WIGGLE_LAYER_HTML',
+ 'normalHTML', 'gemHTML', 'dimmedGemHTML', 'bombHTML', 'clickedBombHTML', 'dimmedMineHTML', 'wigglingTileHTML',
+ 'TILE_REVEAL_GEM_DELAY_MS', 'TILE_REVEAL_BOMB_DELAY_MS',
+ 'ensureTileWiggleStyles', 'applyWiggleToRemainingTiles', 'resetWiggleAnimation', 'checkAndApplyWiggleAnimation',
+ 'replaceTileWithType', 'setTileFetchingState', 'smoothRevealGem', 'playTileLottie'
+];
+const prelude = `
+ let selectedMines = 5, clickCounters = {}, clickedTilesDuringBet = new Set();
+ let cashoutProcessing = false, bombHit = false;
+ const getSelectedMinesCount = () => selectedMines;
+ let audioCalls = 0, gemDecrements = 0;
+ const playGemAudio = () => audioCalls++;
+ const decreaseFakeGemsCounter = n => gemDecrements += n;
+ const MINE_EFFECT_URL = '';
+ const getFreshMineUrl = () => '';
+ const ensureDotLottieScript = () => {};
+`;
+// Only animation declarations run: no wallet, authentication, telemetry, or game interception.
+let bootstrap = prelude + names.map(name => {
+ assert(declarations.has(name), `Missing animation declaration: ${name}`);
+ return declarations.get(name);
+}).join('\n');
+
+(async () => {
+ const browser = await chromium.launch({executablePath:'/usr/local/bin/google-chrome', headless:true, args:['--no-sandbox']});
+ try {
+  const page = await browser.newPage({ viewport: { width: 960, height: 850 } });
+  const pageErrors=[];
+  page.on('pageerror',error=>pageErrors.push(error.message));
+  await page.route('**/*', route => route.abort());
+  await page.setContent('<body style="background:#0f212e;color:white;font:16px system-ui"><h1>Local Mines animation check</h1><p>No account or transactions — animation-only fixture</p><div data-testid="game-mines" class="wrap"></div><div data-modal-card="true"><button class="tile" id="outside">Unrelated tile</button></div></body>');
+  await page.addScriptTag({content:bootstrap});
+  await page.evaluate(() => {
+    const board = document.querySelector('[data-testid="game-mines"]');
+    board.style.cssText = 'display:grid;grid-template-columns:repeat(5,1fr);gap:12px;width:560px;max-width:100%';
+    for(let i=0;i<25;i++) {
+      const template=document.createElement('template'); template.innerHTML=normalHTML;
+      const tile=template.content.firstElementChild;
+      tile.dataset.gameTileIndex=String(i); tile.dataset.testid=`game-tile-${i+1}`;
+      board.append(tile);
+    }
+    ensureTileWiggleStyles();
+  });
+  assert.equal(await page.locator('button.tile').count(), 26);
+  assert.equal(await page.locator('#outside').evaluate(node => node.style.length), 0);
+  const tiles = () => page.locator('[data-popper-mines-board] > button.tile');
+  const counts = {1:10,2:10,3:9,4:9,5:8,6:8,7:8,8:7,9:7,10:6,11:6,12:5,13:5,14:5,15:4,16:4,17:3,18:3,19:3,20:2,21:2,22:2,23:1,24:Infinity};
+  for (const [mines, threshold] of Object.entries(counts)) {
+    await page.evaluate(({mines, threshold}) => {
+      selectedMines=Number(mines);
+      getPopperMinesTiles().forEach(tile => replaceTileWithType(tile, 'normal'));
+      const tiles=getPopperMinesTiles();
+      // Count only completed reveals; pending clicks and modal tiles must not start wiggle.
+      clickCounters[selectedMines]=99;
+      clickedTilesDuringBet=new Set(Array.from({length:24}, (_,i)=>i));
+      checkAndApplyWiggleAnimation();
+      if(document.querySelector('.wiggling')) throw Error('Premature wiggle');
+      const count=Number.isFinite(threshold) ? threshold : 1;
+      for(let i=0;i<count;i++) {
+        tiles[i].dataset.revealed='true'; tiles[i].dataset.gameTileStatus='gem';
+        if(i===count-2) {
+          checkAndApplyWiggleAnimation();
+          if(document.querySelector('.wiggling')) throw Error('Threshold off by one');
+        }
+      }
+      checkAndApplyWiggleAnimation();
+    }, {mines, threshold});
+    assert.equal(await page.locator('.wiggling').count(), Number.isFinite(threshold) ? 25-threshold : 0, `${mines} mines`);
+  }
+  await page.evaluate(() => {
+    getPopperMinesTiles().forEach(tile => replaceTileWithType(tile,'normal'));
+    selectedMines=23;
+    replaceTileWithType(getPopperMinesTiles()[0],'gem');
+    checkAndApplyWiggleAnimation();
+  });
+  assert.equal(await page.locator('.wiggling').count(), 24);
+  const phase=await tiles().nth(1).evaluate(tile => tile.style.getPropertyValue('--wiggle-delay'));
+  assert.equal(phase, '-171ms');
+  const animation = await tiles().nth(1).locator('.wiggle-layer').evaluate(node => {
+    window.savedWiggle=node.getAnimations()[0];
+    return {name:getComputedStyle(node).animationName, duration:window.savedWiggle.effect.getTiming().duration};
+  });
+  assert.deepEqual(animation, {name:'stakeTileWiggleAnimation', duration:226});
+  await page.waitForTimeout(40);
+  await page.evaluate(() => checkAndApplyWiggleAnimation());
+  assert(await tiles().nth(1).locator('.wiggle-layer').evaluate(node => node.getAnimations()[0]===window.savedWiggle), 'Do not restart existing wiggle');
+  await page.evaluate(() => setTileFetchingState(getPopperMinesTiles()[1]));
+  assert.equal(await tiles().nth(1).locator('.wiggling').count(),0);
+  assert.equal(await tiles().nth(1).locator('.cover').evaluate(node=>getComputedStyle(node).animationName),'popperTileFetching');
+  await page.evaluate(() => {
+    const tile=getPopperMinesTiles()[1];
+    replaceTileWithType(tile,'gem'); playTileLottie(tile); playTileLottie(tile);
+  });
+  assert.equal(await tiles().nth(1).locator('.athr-original-lottie-host').count(),1,'Reveal is idempotent');
+  await page.waitForFunction(() => Array.from(athrOriginalPlayers.values()).some(player=>player.isLoaded && player.currentFrame>0));
+  assert(await tiles().nth(1).locator('.athr-original-lottie-host svg').count());
+  const coverDuration=await tiles().nth(1).locator('.cover').evaluate(node=>getComputedStyle(node).animationDuration);
+  assert.equal(coverDuration,'0.16s');
+  await page.waitForFunction(() => athrOriginalPlayers.size===0);
+  assert(await tiles().nth(1).locator('.athr-original-lottie-host svg').count(), 'Completed SVG persists after player cleanup');
+  await page.evaluate(() => {
+    replaceTileWithType(getPopperMinesTiles()[2],'bomb',true);
+    replaceTileWithType(getPopperMinesTiles()[3],'dimmed-gem');
+    replaceTileWithType(getPopperMinesTiles()[4],'dimmed-bomb');
+  });
+  assert.equal(await tiles().nth(2).locator('.cover').evaluate(node=>getComputedStyle(node).animationDuration),'0.22s');
+  assert.equal(await tiles().nth(3).locator('.athr-original-lottie-host').count(),0);
+  assert.equal(await tiles().nth(4).locator('.athr-original-lottie-host').count(),0);
+  assert.equal(await tiles().nth(3).locator(':scope > .gem').evaluate(node=>getComputedStyle(node).opacity),'0.5');
+  assert(await tiles().nth(4).isDisabled());
+  // Replacing a live explosion must release its renderer, not keep a detached animation alive.
+  await page.evaluate(() => replaceTileWithType(getPopperMinesTiles()[2],'normal'));
+  assert.equal(await tiles().nth(2).locator('.athr-original-lottie-host').count(),0);
+  assert.equal(await page.evaluate(()=>athrOriginalPlayers.size),0);
+  await page.evaluate(() => {
+    getPopperMinesTiles().forEach(tile=>replaceTileWithType(tile,'normal'));
+    selectedMines=5;
+    window.revealFinished=false;
+    smoothRevealGem(getPopperMinesTiles()[0],'gem',()=>window.revealFinished=true);
+  });
+  assert(await tiles().nth(0).evaluate(tile=>tile.classList.contains('fetching')));
+  await page.waitForTimeout(200);
+  assert.equal(await tiles().nth(0).getAttribute('data-revealed'),'false');
+  await page.waitForFunction(()=>window.revealFinished);
+  assert.equal(await tiles().nth(0).getAttribute('data-revealed'),'true');
+  assert.deepEqual(await page.evaluate(()=>({audioCalls,gemDecrements})),{audioCalls:1,gemDecrements:1});
+  // Desktop and narrow layouts retain five equal square tracks.
+  for (const width of [960,390]) {
+    await page.setViewportSize({width,height:850});
+    const rects=await tiles().evaluateAll(nodes=>nodes.map(node=>{
+      const r=node.getBoundingClientRect();return {x:r.x,y:r.y,width:r.width,height:r.height};
+    }));
+    assert.equal(new Set(rects.slice(0,5).map(r=>r.y)).size,1);
+    assert(rects[5].y>rects[0].y);
+    for(const rect of rects) assert(Math.abs(rect.width-rect.height)<1,'Square tiles');
+    assert(rects[4].x+rects[4].width<=width,'No horizontal overflow');
+  }
+  await page.setViewportSize({width:960,height:850});
+  await page.evaluate(() => {
+    selectedMines=23;
+    replaceTileWithType(getPopperMinesTiles()[1],'bomb',true);
+    replaceTileWithType(getPopperMinesTiles()[2],'dimmed-gem');
+    replaceTileWithType(getPopperMinesTiles()[3],'dimmed-bomb');
+    checkAndApplyWiggleAnimation();
+  });
+  await page.waitForTimeout(850);
+  await page.screenshot({path:'.hoplite/artifacts/mines-animation-check.png'});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.evaluate(()=>replaceTileWithType(getPopperMinesTiles()[4],'gem'));
+  await page.waitForTimeout(100);
+  assert.equal(await page.locator('.wiggling').first().evaluate(node=>getComputedStyle(node).animationName),'none');
+  assert.equal(await page.evaluate(()=>athrOriginalPlayers.size),0);
+  assert(await tiles().nth(4).locator('.athr-original-lottie-host svg').count());
+  // A new round/configuration and a dropped-below-threshold state stop all motion.
+  await page.evaluate(()=>{selectedMines=24;checkAndApplyWiggleAnimation();});
+  assert.equal(await page.locator('.wiggling').count(),0);
+  assert.equal(await page.locator('#outside').innerText(),'Unrelated tile');
+  assert.deepEqual(pageErrors,[]);
+  console.log(`PASS: all 24 thresholds, stable phase, fetching, embedded gem/mine playback, one-shot cleanup, dimmed results, desktop/mobile grid, reduced motion, and modal isolation (${path.basename(file)})`);
+
+ } finally { await browser.close(); }
+})().catch(error => {console.error(error); process.exitCode=1;});
