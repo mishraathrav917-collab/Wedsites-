@@ -1,0 +1,9 @@
+const fs=require('fs'),acorn=require('../animation-tools/node_modules/acorn');const file='original-file-animation-fixed.user.js';let s=fs.readFileSync(file,'utf8');const candidate=fs.readFileSync('.hoplite/rework/v26-exact-ui.js','utf8');
+const candidateAST=acorn.parse(candidate,{ecmaVersion:'latest'}),editor=candidateAST.body.find(n=>n.type==='FunctionDeclaration'&&n.id.name==='installATHRV26WalletEditor');if(!editor)throw Error('Missing extracted UI');
+const ast=acorn.parse(s,{ecmaVersion:'latest'});let target;function walk(n){if(!n||typeof n!=='object')return;if(n.type==='FunctionDeclaration'&&n.id.name==='installATHRV26WalletEditor')target=n;for(const v of Object.values(n)){if(Array.isArray(v))v.forEach(walk);else if(v&&typeof v==='object')walk(v);}}walk(ast);s=s.slice(0,target.start)+candidate.slice(editor.start,editor.end)+s.slice(target.end);
+s=s.replaceAll("document.getElementById('athr-v26-wallet-editor-root')", "document.getElementById('sudo-fab')");
+s=s.replaceAll('#athr-v26-wallet-editor-root, #balance-ui','#sudo-balance-modal, #sudo-fab, #balance-ui');
+s=s.replace('body:has(#athr-v26-wallet-editor-root .av26-backdrop.is-open)', 'html:has(#sudo-balance-modal[style*="display: flex"])');
+s=s.replaceAll('athr-v26-wallet-editor-root', 'sudo-balance-modal');
+s=s.replace('// @version      5.8.0','// @version      5.9.0').replace('// @description  ATHR 5.8.0 local/demo: shared v26 wallet editor, sequential selected-tile reveals, Cashout state, and Popper wiggle timing.', '// @description  ATHR 5.9.0 local/demo: original ATHR26 balance interface and native wallet, corrected selected tiles, and exact Popper wiggle motion.');
+acorn.parse(s,{ecmaVersion:'latest'});fs.writeFileSync(file,s);console.log('Installed supplied v26 wallet interface without legacy/custom editor');
