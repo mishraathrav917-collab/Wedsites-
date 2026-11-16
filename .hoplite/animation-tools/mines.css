@@ -1,0 +1,144 @@
+            [data-testid="game-mines"]:has(> [data-testid="game-mines-board"]) {
+                display: block !important;
+                grid-template-columns: none !important;
+                aspect-ratio: auto !important;
+            }
+            :is([data-testid="game-mines-board"], [data-popper-mines-board]) {
+                display: grid !important;
+                grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+                grid-template-rows: repeat(5, auto) !important;
+                column-gap: .75em !important;
+                row-gap: 1em !important;
+                width: 100% !important;
+                max-width: 630px !important;
+                margin: 0 auto !important;
+                padding: 0 !important;
+                position: relative;
+                overflow: visible !important;
+            }
+            :is([data-testid="game-mines-board"], [data-popper-mines-board]) > button.tile {
+                box-sizing: border-box !important;
+                position: relative !important;
+                width: 100% !important;
+                height: auto !important;
+                aspect-ratio: 1 !important;
+                min-width: 0 !important;
+                min-height: 0 !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                border: 0 !important;
+                border-radius: 8px !important;
+                background: transparent !important;
+                box-shadow: none !important;
+                overflow: visible !important;
+                --duration: 300ms;
+                --fetch-duration: 600ms;
+            }
+            :is([data-testid="game-mines-board"], [data-popper-mines-board]) > button.tile.popper-native-tile {
+                animation: none !important;
+                transform: none;
+            }
+            :is([data-testid="game-mines-board"], [data-popper-mines-board]) > button.tile > .wiggle-layer {
+                position: absolute !important;
+                inset: 0 !important;
+                pointer-events: none;
+                transform-origin: center;
+            }
+            :is([data-testid="game-mines-board"], [data-popper-mines-board]) > button.tile .cover {
+                position: absolute !important;
+                inset: 0 !important;
+                border-radius: 8px !important;
+                background: #2f4553 !important;
+                box-shadow: 0 var(--shadow, .3em) #213743 !important;
+            }
+            :is([data-testid="game-mines-board"], [data-popper-mines-board]) > button.tile .cover > :is(.tile-top, .tile-bottom) {
+                display: none !important;
+            }
+            :is([data-testid="game-mines-board"], [data-popper-mines-board]) > button.tile .cover.idle {
+                opacity: 1 !important;
+                transform: none !important;
+                animation: none !important;
+            }
+            :is([data-testid="game-mines-board"], [data-popper-mines-board]) > button.tile.idle:not(:disabled):hover .cover.idle {
+                background: #557086 !important;
+                top: var(--small-shadow, -.15em) !important;
+            }
+            :is([data-testid="game-mines-board"], [data-popper-mines-board]) > button.tile .cover.fetching {
+                animation: popperTileFetching var(--fetch-duration, 600ms) ease infinite !important;
+            }
+            :is([data-testid="game-mines-board"], [data-popper-mines-board]) > button.tile .wiggle-layer.wiggling {
+                animation: stakeTileWiggleAnimation var(--wiggle-duration, 226ms) ease-in-out var(--wiggle-delay, -148ms) infinite !important;
+                will-change: transform;
+            }
+            :is([data-testid="game-mines-board"], [data-popper-mines-board]) > button.tile.popper-native-tile:is(.gem, .mine) {
+                background: #071824 !important;
+                box-shadow: none !important;
+            }
+            button.tile.popper-native-tile > .cover.gem {
+                animation: popperTileCoverReveal 160ms ease-out forwards !important;
+            }
+            button.tile.popper-native-tile > .cover.mine {
+                animation: popperTileCoverReveal 220ms ease-out forwards !important;
+            }
+            button.tile.popper-native-tile > .gem {
+                position: absolute !important;
+                inset: 0 !important;
+                pointer-events: none;
+                animation: none !important;
+                background: none !important;
+            }
+            button.tile.popper-native-tile > .gem > .motion {
+                position: absolute !important;
+                top: 50% !important;
+                left: 50% !important;
+                width: 100% !important;
+                height: 100% !important;
+                transform: translate(-50%, -50%) scale(.7);
+                animation: none !important;
+            }
+            button.tile.popper-native-tile > .gem.result-gem {
+                opacity: .5 !important;
+            }
+            button.tile.popper-native-tile > .mine:not(.cover) {
+                position: absolute !important;
+                inset: 10% !important;
+                width: 80% !important;
+                height: 80% !important;
+                pointer-events: none;
+                background: none !important;
+                animation: none !important;
+            }
+            button.tile.popper-native-tile > .mine:not(.cover):not(.revealed) {
+                opacity: .5 !important;
+                transform: scale(.7) !important;
+            }
+            button.tile.popper-native-tile > :is(.gem, .mine) svg {
+                display: block;
+                width: 100% !important;
+                height: 100% !important;
+                max-width: none !important;
+                max-height: none !important;
+                margin: 0 !important;
+            }
+            @keyframes popperTileFetching {
+                0%, 100% { transform: scale(1); }
+                50% { transform: scale(1.1); }
+            }
+            @keyframes popperTileCoverReveal {
+                from { transform: scale(1); opacity: 1; }
+                to { transform: scale(0); opacity: 0; }
+            }
+            @keyframes stakeTileWiggleAnimation {
+                0%, 100% { transform: translate3d(calc(-1 * var(--wiggle-distance, .4px)), var(--wiggle-lift, .25px), 0) rotate(calc(-1 * var(--wiggle-angle, .315deg))); }
+                50% { transform: translate3d(var(--wiggle-distance, .4px), calc(-1 * var(--wiggle-drop, .1625px)), 0) rotate(var(--wiggle-angle, .315deg)); }
+            }
+            @media (prefers-reduced-motion: reduce) {
+                :is([data-testid="game-mines-board"], [data-popper-mines-board]) > button.tile :is(.wiggle-layer.wiggling, .cover.fetching) {
+                    animation: none !important;
+                    transform: none !important;
+                }
+                button.tile.popper-native-tile > :is(.cover.gem, .cover.mine) {
+                    animation: none !important;
+                    opacity: 0 !important;
+                }
+            }
