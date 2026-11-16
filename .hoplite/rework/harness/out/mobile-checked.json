@@ -1,0 +1,1168 @@
+{
+  "script": "/tmp/hoplite/workspace/original-file-animation-fixed.user.js",
+  "label": "mobile-checked",
+  "control": "range",
+  "errors": [],
+  "dialogs": [],
+  "console": [],
+  "blocked": [],
+  "steps": [
+    {
+      "name": "goto",
+      "ms": 2933,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$0.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "fund-wallet-in-startup-modal",
+      "ms": 3271,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "close-tools-panel-initial",
+      "ms": 765,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "open-tools-launcher",
+      "ms": 1025,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "open-settings",
+      "ms": 1075,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "close-tools-panel",
+      "ms": 767,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "set-bet-amount-10-usd",
+      "ms": 806,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-1",
+      "ms": 595,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 1,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-2",
+      "ms": 727,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 2,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-3",
+      "ms": 498,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 3,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-4",
+      "ms": 529,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 4,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-5",
+      "ms": 473,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 5,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-6",
+      "ms": 505,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 6,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-7",
+      "ms": 625,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 7,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-8",
+      "ms": 564,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 8,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-9",
+      "ms": 500,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "idle-after-9-selected-3s",
+      "ms": 3018,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "unselect-tile-1",
+      "ms": 734,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 8,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "reselect-tile-1",
+      "ms": 750,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "assert-no-selection-sound",
+      "ms": 106,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "mines-slider-to-3",
+      "ms": 842,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "22",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "mines-slider-back-to-1",
+      "ms": 823,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "open-tools-wallet",
+      "ms": 1768,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "wallet-change-currency-ETH",
+      "ms": 647,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "wallet-apply",
+      "ms": 1399,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet (disabled)",
+        "header": "$0.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "wallet-change-local-INR-apply",
+      "ms": 1636,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$264.05",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "wallet-reopen-select-BTC-apply",
+      "ms": 1936,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "wallet-close-tools",
+      "ms": 684,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "press-bet",
+      "ms": 6155,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 2,
+        "gem": 6,
+        "mine": 0,
+        "revealed": 6,
+        "betButton": "cashout-button:Cashout",
+        "header": "$4,990.00",
+        "gems": "18",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "wait-auto-reveal-4s",
+      "ms": 4008,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 9,
+        "mine": 0,
+        "revealed": 9,
+        "betButton": "cashout-button:Cashout",
+        "header": "$4,990.00",
+        "gems": "15",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "press-cashout",
+      "ms": 2613,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 24,
+        "mine": 1,
+        "revealed": 9,
+        "betButton": "bet-button:Bet",
+        "header": "$5,005.47",
+        "gems": "15",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": true
+      }
+    },
+    {
+      "name": "tap-board-to-reset",
+      "ms": 1268,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,005.47",
+        "gems": "15",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "reselect-3-tiles",
+      "ms": 1579,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 3,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,005.47",
+        "gems": "15",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "press-bet-2",
+      "ms": 5238,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 3,
+        "mine": 0,
+        "revealed": 3,
+        "betButton": "cashout-button:Cashout",
+        "header": "$4,995.47",
+        "gems": "21",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "manual-tiles-until-mine",
+      "ms": 6044,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 24,
+        "mine": 1,
+        "revealed": 8,
+        "betButton": "bet-button:Bet",
+        "header": "$4,995.47",
+        "gems": "17",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-board-to-reset-2",
+      "ms": 1351,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$4,995.47",
+        "gems": "17",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "open-header-coin-toggle",
+      "ms": 981,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$4,995.47",
+        "gems": "17",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "pick-header-currency-LTC",
+      "ms": 1410,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet (disabled)",
+        "header": "$0.00",
+        "gems": "17",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "random-pick-click",
+      "ms": 850,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet (disabled)",
+        "header": "$0.00",
+        "gems": "17",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "bet-history-rows",
+      "ms": 604,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet (disabled)",
+        "header": "$0.00",
+        "gems": "17",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    }
+  ],
+  "taps": [
+    {
+      "selector": "#athr-mobile-launcher",
+      "nth": 0,
+      "under": "span.athr-launcher-text",
+      "onTarget": true
+    },
+    {
+      "selector": "#sudo-wallet-launcher",
+      "nth": 0,
+      "under": "span#sudo-wallet-summary.trigger-balance",
+      "onTarget": true
+    },
+    {
+      "selector": "#sudo-set-btn",
+      "nth": 0,
+      "under": "button#sudo-set-btn.wallet-apply",
+      "onTarget": true
+    },
+    {
+      "selector": "#sudo-close-btn",
+      "nth": 0,
+      "under": "button#sudo-close-btn.wallet-close",
+      "onTarget": true
+    },
+    {
+      "selector": "#balance-ui-minimize-btn",
+      "nth": 0,
+      "under": "svg",
+      "onTarget": true
+    },
+    {
+      "selector": "#athr-mobile-launcher",
+      "nth": 0,
+      "under": "span.athr-launcher-text",
+      "onTarget": true
+    },
+    {
+      "selector": "#balance-ui-settings-btn",
+      "nth": 0,
+      "under": "svg",
+      "onTarget": true
+    },
+    {
+      "selector": "#balance-ui-minimize-btn",
+      "nth": 0,
+      "under": "svg",
+      "onTarget": true
+    },
+    {
+      "selector": "#fake-bet-input",
+      "nth": 0,
+      "under": "input#fake-bet-input.input",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 0,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 1,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 2,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 3,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 4,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 5,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 6,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 7,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 8,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 0,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 0,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "#athr-mobile-launcher",
+      "nth": 0,
+      "under": "span.athr-launcher-text",
+      "onTarget": true
+    },
+    {
+      "selector": "#sudo-wallet-launcher",
+      "nth": 0,
+      "under": "span#sudo-wallet-summary.trigger-balance",
+      "onTarget": true
+    },
+    {
+      "selector": "#sudo-set-btn",
+      "nth": 0,
+      "under": "button#sudo-set-btn.wallet-apply",
+      "onTarget": true
+    },
+    {
+      "selector": "#sudo-set-btn",
+      "nth": 0,
+      "under": "button#sudo-set-btn.wallet-apply",
+      "onTarget": true
+    },
+    {
+      "selector": "#sudo-set-btn",
+      "nth": 0,
+      "under": "button#sudo-set-btn.wallet-apply",
+      "onTarget": true
+    },
+    {
+      "selector": "#balance-ui-minimize-btn",
+      "nth": 0,
+      "under": "svg",
+      "onTarget": true
+    },
+    {
+      "selector": "button[data-testid=\"bet-button\"]",
+      "nth": 0,
+      "under": "span",
+      "onTarget": true
+    },
+    {
+      "selector": "button[data-testid=\"cashout-button\"]",
+      "nth": 0,
+      "under": "span",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"]",
+      "nth": 0,
+      "under": "div.divider",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 0,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 1,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 2,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "button[data-testid=\"bet-button\"]",
+      "nth": 0,
+      "under": "span",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 3,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 4,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 5,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 6,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 7,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"]",
+      "nth": 0,
+      "under": "button.tile",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"coin-toggle\"]",
+      "nth": 0,
+      "under": "span.ds-body-md",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"coin-toggle-currency-ltc\"]",
+      "nth": 0,
+      "under": "button",
+      "onTarget": true
+    },
+    {
+      "selector": "button[data-testid=\"game-random-pick\"]",
+      "nth": 0,
+      "under": "div.game-sidebar",
+      "onTarget": false
+    }
+  ],
+  "final": {
+    "active": true,
+    "tiles": 25,
+    "selected": 0,
+    "gem": 0,
+    "mine": 0,
+    "revealed": 0,
+    "betButton": "bet-button:Bet (disabled)",
+    "header": "$0.00",
+    "gems": "17",
+    "panel": true,
+    "launcher": true,
+    "fab": false,
+    "notice": null,
+    "resultCard": false
+  },
+  "health": {
+    "storedQueue": [],
+    "liveType": "object",
+    "liveQueue": []
+  },
+  "elapsedMs": 62110,
+  "caughtList": []
+}
