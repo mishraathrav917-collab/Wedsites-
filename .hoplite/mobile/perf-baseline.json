@@ -1,0 +1,4145 @@
+{
+  "script": {
+    "path": "original-file-animation-fixed.user.js",
+    "version": "5.11.1",
+    "bytes": 1642764
+  },
+  "setup": {
+    "page": "https://stake.ac/casino/games/mines",
+    "viewport": "390x844",
+    "deviceScaleFactor": 2.75,
+    "cpuThrottle": 4,
+    "idleMs": 15000,
+    "scenario": "bet",
+    "offline": true
+  },
+  "timingsMs": {
+    "navigationAndStartup": 3403,
+    "idle": 15340,
+    "workload": 10624,
+    "total": 29831
+  },
+  "startup": {
+    "counters": {
+      "timers": {
+        "intervals": {
+          "created": 9,
+          "fired": 10,
+          "active": 8,
+          "callbackMs": 57.1999999997206,
+          "maxCallbackMs": 54.699999999953434,
+          "bySite": {
+            "userscript:20946:3 | scan | 2000ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 1,
+              "callbackMs": 1.6000000000931323,
+              "maxCallbackMs": 1.6000000000931323
+            },
+            "userscript:186:7 | anonymous | 100ms": {
+              "created": 1,
+              "fired": 4,
+              "active": 0,
+              "callbackMs": 0.2999999998137355,
+              "maxCallbackMs": 0.2999999998137355
+            },
+            "userscript:20510:5 | anonymous | 800ms": {
+              "created": 1,
+              "fired": 2,
+              "active": 1,
+              "callbackMs": 0.09999999986030161,
+              "maxCallbackMs": 0.09999999986030161
+            },
+            "userscript:4530:20 | anonymous | 700ms": {
+              "created": 1,
+              "fired": 2,
+              "active": 1,
+              "callbackMs": 55.10000000009313,
+              "maxCallbackMs": 54.699999999953434
+            },
+            "userscript:4530:20 | anonymous | 60000ms": {
+              "created": 1,
+              "fired": 0,
+              "active": 1,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:4530:20 | anonymous | 2000ms": {
+              "created": 3,
+              "fired": 0,
+              "active": 3,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:4530:20 | anonymous | 1500ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 1,
+              "callbackMs": 0.09999999986030161,
+              "maxCallbackMs": 0.09999999986030161
+            }
+          }
+        },
+        "timeouts": {
+          "created": 18,
+          "fired": 12,
+          "active": 1,
+          "callbackMs": 108.0999999998603,
+          "maxCallbackMs": 103.0999999998603,
+          "bySite": {
+            "userscript:unknown | anonymous | 500ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.8999999999068677,
+              "maxCallbackMs": 0.8999999999068677
+            },
+            "userscript:4530:20 | anonymous | 240ms": {
+              "created": 1,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:4530:20 | anonymous | 0ms": {
+              "created": 2,
+              "fired": 2,
+              "active": 0,
+              "callbackMs": 1.0999999998603016,
+              "maxCallbackMs": 1
+            },
+            "userscript:4530:20 | anonymous | 100ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.5,
+              "maxCallbackMs": 0.5
+            },
+            "userscript:4530:20 | anonymous | 1000ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 103.0999999998603,
+              "maxCallbackMs": 103.0999999998603
+            },
+            "userscript:4530:20 | anonymous | 220ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:11290:29 | anonymous | 100ms": {
+              "created": 2,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.4000000001396984,
+              "maxCallbackMs": 0.4000000001396984
+            },
+            "userscript:102:40 | anonymous | 1500ms": {
+              "created": 2,
+              "fired": 0,
+              "active": 1,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:110:71 | anonymous | 120ms": {
+              "created": 2,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:110:71 | anonymous | 80ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.8999999999068677,
+              "maxCallbackMs": 0.8999999999068677
+            },
+            "userscript:110:71 | anonymous | 40ms": {
+              "created": 2,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.10000000009313226,
+              "maxCallbackMs": 0.10000000009313226
+            },
+            "userscript:102:40 | anonymous | 100ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.6000000000931323,
+              "maxCallbackMs": 0.6000000000931323
+            },
+            "userscript:102:40 | anonymous | 0ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.5,
+              "maxCallbackMs": 0.5
+            }
+          }
+        },
+        "raf": {
+          "created": 10,
+          "fired": 10,
+          "active": 0,
+          "callbackMs": 101.19999999995343,
+          "maxCallbackMs": 29.800000000046566,
+          "bySite": {
+            "userscript:4530:20 | anonymous": {
+              "created": 4,
+              "fired": 4,
+              "active": 0,
+              "callbackMs": 9.300000000046566,
+              "maxCallbackMs": 9.300000000046566
+            },
+            "userscript:85:40 | anonymous": {
+              "created": 3,
+              "fired": 3,
+              "active": 0,
+              "callbackMs": 27.899999999906868,
+              "maxCallbackMs": 27.600000000093132
+            },
+            "userscript:110:71 | anonymous": {
+              "created": 3,
+              "fired": 3,
+              "active": 0,
+              "callbackMs": 64,
+              "maxCallbackMs": 29.800000000046566
+            }
+          }
+        }
+      },
+      "observers": {
+        "created": 17,
+        "observeCalls": 17,
+        "callbacks": 54,
+        "records": 410,
+        "callbackMs": 42.5,
+        "writeCallbacks": 4,
+        "writeFollowups": 3,
+        "bySite": {
+          "userscript:17000:33": {
+            "created": 1,
+            "observeCalls": 1,
+            "callbacks": 6,
+            "records": 36,
+            "callbackMs": 38.89999999990687,
+            "writeCallbacks": 1,
+            "writeFollowups": 1,
+            "targets": {
+              "body": 1
+            }
+          },
+          "userscript:4530:20": {
+            "created": 11,
+            "observeCalls": 11,
+            "callbacks": 46,
+            "records": 371,
+            "callbackMs": 3.6000000000931323,
+            "writeCallbacks": 3,
+            "writeFollowups": 2,
+            "targets": {
+              "html": 5,
+              "#custom-bomb-locations-section": 1,
+              "body": 4,
+              "tbody": 1
+            }
+          },
+          "userscript:unknown": {
+            "created": 1,
+            "observeCalls": 1,
+            "callbacks": 0,
+            "records": 0,
+            "callbackMs": 0,
+            "writeCallbacks": 0,
+            "writeFollowups": 0,
+            "targets": {
+              "document": 1
+            }
+          },
+          "userscript:110:71": {
+            "created": 1,
+            "observeCalls": 1,
+            "callbacks": 0,
+            "records": 0,
+            "callbackMs": 0,
+            "writeCallbacks": 0,
+            "writeFollowups": 0,
+            "targets": {
+              "input": 1
+            }
+          },
+          "userscript:102:40": {
+            "created": 3,
+            "observeCalls": 3,
+            "callbacks": 2,
+            "records": 3,
+            "callbackMs": 0,
+            "writeCallbacks": 0,
+            "writeFollowups": 0,
+            "targets": {
+              "input": 2,
+              "body": 1
+            }
+          }
+        }
+      },
+      "queries": {
+        "calls": 1887,
+        "durationMs": 81.69999999809079,
+        "resultCount": 3096,
+        "bySite": {
+          "getElementsByTagName|document|script": {
+            "calls": 1,
+            "durationMs": 0.09999999986030161,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 1,
+            "site": "userscript:186:7"
+          },
+          "querySelectorAll|document|select[data-testid=\"mines-count\"], input[type=\"range\"][min=\"1\"][max=\"24\"][step=\"1\"]": {
+            "calls": 5,
+            "durationMs": 0.10000000009313226,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 4,
+            "site": "userscript:17017:13"
+          },
+          "querySelector|document|[data-testid=\"bets-stats-profit\"]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:20606:9"
+          },
+          "querySelectorAll|document|[data-athr-display-currency],[data-athr-currency-snapshot=\"true\"],[data-fake-bet-modal=\"true\"],#balance-ui [data-currenc": {
+            "calls": 1,
+            "durationMs": 0.09999999986030161,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|#athr-wallet-balances-popover, .athr-wallet-balances-popover, #athr-all-balances-tooltip, .athr-all-balances-tooltip, [d": {
+            "calls": 9,
+            "durationMs": 0.5999999998603016,
+            "maxMs": 0.20000000018626451,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|element|.athr-brand-mark": {
+            "calls": 8,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|element|.athr-launcher-logo-svg": {
+            "calls": 8,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|.athr-theme-card[data-athr-theme-choice]": {
+            "calls": 9,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 27,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|#athr-vip-card, [data-athr-stake-profile-preview=\"true\"]": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-athr-username-target], [data-athr-original-username], .athr-username-blur, .athr-username-rgb, .athr-username-glas": {
+            "calls": 1,
+            "durationMs": 0.19999999995343387,
+            "maxMs": 0.19999999995343387,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[title],[aria-label],[alt],[data-username],[data-user-name]": {
+            "calls": 2,
+            "durationMs": 0.19999999995343387,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 8,
+            "site": "userscript:16581:13"
+          },
+          "querySelectorAll|document|span.text-neutral-default.edge-typography-body-md-strong[data-ds-text=\"true\"], span.edge-typography-body-md-strong[data-": {
+            "calls": 2,
+            "durationMs": 0.2999999998137355,
+            "maxMs": 0.19999999995343387,
+            "resultCount": 8,
+            "site": "userscript:4518:29"
+          },
+          "querySelectorAll|document|[data-athr-username-target=\"true\"]": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4518:29"
+          },
+          "querySelectorAll|document|#athr-coin-grid .athr-coin-btn, #athr-currency-select": {
+            "calls": 6,
+            "durationMs": 0.2999999998137355,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|element|#balance-ui-header": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:4518:29"
+          },
+          "querySelectorAll|element|.athr-chip-btn": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 14,
+            "site": "userscript:16534:9"
+          },
+          "querySelector|element|.athr-brand-subtitle": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|button[data-testid=\"coin-toggle\"], button[data-testid^=\"coin-toggle-currency-\"], button[data-currency-code], button[data": {
+            "calls": 32,
+            "durationMs": 2.300000000046566,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 242,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|svg[data-ds-icon=\"ETH\"],svg[data-ds-icon=\"USDT\"],svg[data-ds-icon=\"USDC\"],svg[data-ds-icon=\"LTC\"],svg[data-ds-icon=\"XRP\"": {
+            "calls": 45,
+            "durationMs": 61.09999999892898,
+            "maxMs": 4.699999999953434,
+            "resultCount": 639,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|document|#fake-bet-input": {
+            "calls": 21,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 11,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|input[data-testid=\"profit-input\"]": {
+            "calls": 16,
+            "durationMs": 0.09999999986030161,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|#scrollable > div > div.parent.svelte-1ka6h8w > div.ctainer.svelte-1axx8fn > div.layout-spacing.gap-6 > div.game-layout.": {
+            "calls": 16,
+            "durationMs": 2.5999999998603016,
+            "maxMs": 2.5,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|input[readonly].input.spacing-expanded[type=\"text\"], input[readonly][autocomplete=\"on\"].input.spacing-expanded": {
+            "calls": 16,
+            "durationMs": 0.5,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 13,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-testid=\"modal-wallet\"], [data-modal-card=\"true\"], [role=\"dialog\"], .rounded-md.bg-cover, #svelte > div.fixed.left-": {
+            "calls": 51,
+            "durationMs": 7.999999999767169,
+            "maxMs": 5.399999999906868,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|button[data-testid^=\"coin-toggle-currency-\"], button[data-currency-code], [role=\"option\"][data-currency-code], button[da": {
+            "calls": 30,
+            "durationMs": 1.4999999997671694,
+            "maxMs": 0.19999999995343387,
+            "resultCount": 180,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-athr-unsupported-currency]": {
+            "calls": 17,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-athr-wallet-overview-section]": {
+            "calls": 18,
+            "durationMs": 0.19999999995343387,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|document|tr[data-bet-index]": {
+            "calls": 2,
+            "durationMs": 0.10000000009313226,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|table": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|tr[data-bet-index]": {
+            "calls": 4,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|section.section": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-testid=\"notification\"]": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|element|select[data-testid=\"mines-count\"], input[type=\"range\"][min=\"1\"][max=\"24\"][step=\"1\"]": {
+            "calls": 33,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|element|[data-athr-display-currency],[data-athr-currency-snapshot=\"true\"],[data-fake-bet-modal=\"true\"],#balance-ui [data-currenc": {
+            "calls": 72,
+            "durationMs": 1.0999999998603016,
+            "maxMs": 0.20000000018626451,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|element|button[data-testid^=\"coin-toggle-currency-\"],button[data-testid=\"cashout-button\"],[role=\"dialog\"],[role=\"listbox\"],[role": {
+            "calls": 5,
+            "durationMs": 0.20000000018626451,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 2,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|document|[role=\"dialog\"], [data-testid*=\"modal\"], [data-modal-card=\"true\"]": {
+            "calls": 3,
+            "durationMs": 0.09999999986030161,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|[role=\"tooltip\"] .tooltip-content,.tooltip:not(.tooltip-wrapper) > .tooltip-content,.tooltip-content": {
+            "calls": 8,
+            "durationMs": 0.40000000037252903,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|.game-result-wrap[data-athr-currency-snapshot=\"true\"]": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|document|input[data-testid=\"input-game-amount\"]": {
+            "calls": 7,
+            "durationMs": 0.09999999986030161,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 5,
+            "site": "userscript:102:40"
+          },
+          "querySelector|document|button[data-testid=\"cashout-button\"]": {
+            "calls": 3,
+            "durationMs": 0.20000000018626451,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|#svelte > div.fixed.left-0, div.fixed.left-0": {
+            "calls": 5,
+            "durationMs": 0.19999999995343387,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:85:40"
+          },
+          "querySelector|document|.input-wrap": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|input[data-testid=\"input-game-amount\"], #fake-bet-input, [data-tm-fake-wrapper=\"1\"]": {
+            "calls": 28,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|document|[data-modal-card=\"true\"]": {
+            "calls": 4,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|element|[data-testid=\"notification\"]": {
+            "calls": 30,
+            "durationMs": 0.10000000009313226,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|document|[data-fake-gems=\"true\"]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|document|.grid-row.svelte-1wz9dhz[data-fake-gems=\"true\"]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|document|label": {
+            "calls": 1,
+            "durationMs": 0.10000000009313226,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 30,
+            "site": "userscript:110:71"
+          },
+          "querySelector|element|input": {
+            "calls": 10,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 10,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|element|span[slot=\"label\"], [data-ds-text], span": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 5,
+            "site": "userscript:110:71"
+          },
+          "querySelector|element|input.input.spacing-expanded.svelte-dka04o": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:110:71"
+          },
+          "querySelector|element|svg[data-ds-icon]": {
+            "calls": 286,
+            "durationMs": 0.10000000009313226,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 286,
+            "site": "userscript:10708:13"
+          },
+          "querySelector|element|span[title]": {
+            "calls": 286,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 286,
+            "site": "userscript:10708:13"
+          },
+          "querySelector|element|button[data-testid^=\"coin-toggle-currency-\"], button[data-currency-code], [role=\"option\"][data-currency-code], button[da": {
+            "calls": 160,
+            "durationMs": 0.19999999995343387,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:16533:23"
+          },
+          "querySelectorAll|element|svg[data-ds-icon]": {
+            "calls": 80,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 80,
+            "site": "userscript:16533:23"
+          },
+          "querySelectorAll|element|span[title]": {
+            "calls": 80,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 80,
+            "site": "userscript:16533:23"
+          },
+          "querySelectorAll|element|[data-testid*=\"balance\" i], span[data-ds-text=\"true\"], .content span, span": {
+            "calls": 86,
+            "durationMs": 0.20000000018626451,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 258,
+            "site": "userscript:10708:13"
+          },
+          "querySelector|element|svg": {
+            "calls": 258,
+            "durationMs": 0.10000000009313226,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 86,
+            "site": "userscript:10708:13"
+          },
+          "querySelector|element|[data-tm-fake-wrapper=\"1\"]": {
+            "calls": 2,
+            "durationMs": 0.09999999986030161,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 1,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|[data-tm-fake-wrapper=\"1\"]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|[data-athr-display-prefix=\"true\"], .athr-display-prefix": {
+            "calls": 7,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|input[data-testid=\"input-game-amount\"]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|.input-content": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|.after-icon": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|input, svg": {
+            "calls": 12,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 6,
+            "site": "userscript:5298:30"
+          },
+          "querySelector|document|div[data-testid=\"conversion-amount\"] span[data-ds-text=\"true\"]": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 3,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|span[title=\"eth\"],span[title=\"usdt\"],span[title=\"usdc\"],span[title=\"ltc\"],span[title=\"xrp\"],span[title=\"sol\"],span[title": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|svg[data-ds-icon=\"ETH\"],svg[data-ds-icon=\"USDT\"],svg[data-ds-icon=\"USDC\"],svg[data-ds-icon=\"LTC\"],svg[data-ds-icon=\"XRP\"": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|span[data-ds-text=\"true\"]": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 2,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|[role=\"tooltip\"] .tooltip-content,.tooltip:not(.tooltip-wrapper) > .tooltip-content,.tooltip-content": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|button, [role=\"button\"]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 2,
+            "site": "userscript:102:40"
+          },
+          "querySelector|document|#tm-exact-press-style": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|button[data-testid=\"amount-halve\"]": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 6,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|button": {
+            "calls": 12,
+            "durationMs": 0.09999999986030161,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 744,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|button[data-testid=\"amount-double\"]": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 6,
+            "site": "userscript:102:40"
+          },
+          "querySelector|document|.input-button-wrap.svelte-dka04o": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|.athr-fiat-flag, .athr-display-prefix": {
+            "calls": 7,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "getElementsByClassName|document|lottie": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:93:70"
+          },
+          "getElementsByClassName|document|bodymovin": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:93:70"
+          },
+          "querySelectorAll|element|th": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 4,
+            "site": "userscript:85:40"
+          },
+          "querySelector|element|tbody": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:85:40"
+          },
+          "querySelectorAll|element|[data-athr-health-option]": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 6,
+            "site": "userscript:20835:13"
+          },
+          "querySelector|element|#athr-health-status": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:20835:13"
+          },
+          "querySelector|element|#athr-health-queue": {
+            "calls": 1,
+            "durationMs": 0.10000000009313226,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 1,
+            "site": "userscript:20835:13"
+          },
+          "querySelector|document|[data-testid=\"game-mines-board\"]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:20846:36"
+          },
+          "querySelectorAll|document|[data-testid=\"mines-bet-preview\"]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:20859:50"
+          },
+          "querySelectorAll|document|button.fake-stake-loader-active": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:20870:43"
+          },
+          "querySelector|document|[data-fake-gems-input]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:20880:52"
+          },
+          "querySelectorAll|element|:scope > button.tile": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 25,
+            "site": "userscript:20881:57"
+          },
+          "querySelector|element|button.tile": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:20881:225"
+          },
+          "querySelector|document|button[data-testid=\"bet-button\"]": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 2,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|#fake-bet-input": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:102:40"
+          }
+        },
+        "documentCalls": 389
+      },
+      "layoutReads": {
+        "calls": 503,
+        "durationMs": 2.000000000698492,
+        "trackedWriteThenRead": 49,
+        "bySite": {
+          "getComputedStyle|userscript:110:71": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 2
+          },
+          "getComputedStyle|userscript:10708:13": {
+            "calls": 44,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 8
+          },
+          "getBoundingClientRect|userscript:10708:13": {
+            "calls": 44,
+            "durationMs": 0.6000000003259629,
+            "maxMs": 0.4000000001396984,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:12541:13": {
+            "calls": 44,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 8
+          },
+          "getBoundingClientRect|userscript:12541:13": {
+            "calls": 44,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:16559:21": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 1
+          },
+          "getBoundingClientRect|userscript:16559:21": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:16535:9": {
+            "calls": 44,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 8
+          },
+          "getBoundingClientRect|userscript:16535:9": {
+            "calls": 44,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:102:40": {
+            "calls": 5,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 1
+          },
+          "getBoundingClientRect|userscript:102:40": {
+            "calls": 4,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:5231:17": {
+            "calls": 44,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 8
+          },
+          "getBoundingClientRect|userscript:5231:17": {
+            "calls": 44,
+            "durationMs": 0.7000000001862645,
+            "maxMs": 0.39999999990686774,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:14972:13": {
+            "calls": 11,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 2
+          },
+          "getBoundingClientRect|userscript:14972:13": {
+            "calls": 11,
+            "durationMs": 0.4000000001396984,
+            "maxMs": 0.4000000001396984,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:15089:17": {
+            "calls": 11,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 2
+          },
+          "getBoundingClientRect|userscript:15089:17": {
+            "calls": 11,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:5301:45": {
+            "calls": 22,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 4
+          },
+          "getBoundingClientRect|userscript:5301:45": {
+            "calls": 22,
+            "durationMs": 0.20000000018626451,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:20881:121": {
+            "calls": 1,
+            "durationMs": 0.09999999986030161,
+            "maxMs": 0.09999999986030161,
+            "trackedWriteThenRead": 1
+          },
+          "getComputedStyle|userscript:20881:158": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:20881:254": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:12542:13": {
+            "calls": 22,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 4
+          },
+          "getBoundingClientRect|userscript:12542:13": {
+            "calls": 22,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          }
+        }
+      },
+      "domMutations": {
+        "records": 648,
+        "addedNodes": 67,
+        "removedNodes": 3,
+        "childList": 64,
+        "attributes": 584,
+        "characterData": 0,
+        "attributeNames": {
+          "data-athr-theme": 16,
+          "data-athr-logo-hidden": 16,
+          "hidden": 9,
+          "aria-pressed": 25,
+          "style": 20,
+          "aria-expanded": 1,
+          "data-athr-wallet-replaced": 1,
+          "data-gems-listener-attached": 1,
+          "data-athr-native-currency": 372,
+          "data-athr-wallet-row": 80,
+          "data-athr-balance-slot": 1,
+          "data-athr-balance-rendered": 6,
+          "data-athr-active-currency": 6,
+          "data-tm-exact-overlay-applied": 1,
+          "type": 1,
+          "inputmode": 1,
+          "pattern": 1,
+          "autocomplete": 1,
+          "autocorrect": 1,
+          "autocapitalize": 1,
+          "spellcheck": 1,
+          "placeholder": 1,
+          "data-athr-input-wired": 1,
+          "id": 1,
+          "data-athr-display-mode": 6,
+          "data-athr-display-currency": 6,
+          "class": 7
+        }
+      },
+      "domWriteCalls": {
+        "total": 1245,
+        "byKind": {
+          "node.textContent": 232,
+          "node.appendChild": 222,
+          "classList.toggle": 33,
+          "element.innerHTML": 7,
+          "classList.remove": 29,
+          "element.setAttribute": 557,
+          "style.setProperty": 5,
+          "element.removeAttribute": 57,
+          "node.removeChild": 98,
+          "classList.add": 2,
+          "node.insertBefore": 1,
+          "element.insertAdjacentElement": 1,
+          "element.replaceChildren": 1
+        }
+      },
+      "longTasks": {
+        "count": 7,
+        "durationMs": 1329,
+        "maxMs": 560
+      }
+    },
+    "animations": {
+      "activeWebAnimations": 2,
+      "totalWebAnimations": 3,
+      "lottieHosts": 0,
+      "svgs": 15,
+      "lottieGlobals": []
+    },
+    "pageMetrics": {
+      "Timestamp": 1804.043975,
+      "TaskDuration": 2.547551,
+      "ScriptDuration": 0.374134,
+      "LayoutDuration": 0.179496,
+      "RecalcStyleDuration": 0.107713,
+      "TaskOtherDuration": 1.21398,
+      "LayoutCount": 12,
+      "RecalcStyleCount": 25,
+      "JSHeapUsedSize": 6648772,
+      "Nodes": 4812,
+      "JSEventListeners": 260
+    }
+  },
+  "idle": {
+    "counters": {
+      "timers": {
+        "intervals": {
+          "created": 0,
+          "fired": 82,
+          "active": 8,
+          "callbackMs": 72.1,
+          "maxCallbackMs": 54.699999999953434,
+          "bySite": {
+            "userscript:20946:3 | scan | 2000ms": {
+              "created": 0,
+              "fired": 7,
+              "active": 1,
+              "callbackMs": 37.5,
+              "maxCallbackMs": 26
+            },
+            "userscript:186:7 | anonymous | 100ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.2999999998137355
+            },
+            "userscript:20510:5 | anonymous | 800ms": {
+              "created": 0,
+              "fired": 19,
+              "active": 1,
+              "callbackMs": 0.2,
+              "maxCallbackMs": 0.10000000009313226
+            },
+            "userscript:4530:20 | anonymous | 700ms": {
+              "created": 0,
+              "fired": 22,
+              "active": 1,
+              "callbackMs": 27.9,
+              "maxCallbackMs": 54.699999999953434
+            },
+            "userscript:4530:20 | anonymous | 60000ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 1,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:4530:20 | anonymous | 2000ms": {
+              "created": 0,
+              "fired": 24,
+              "active": 3,
+              "callbackMs": 5.3,
+              "maxCallbackMs": 3
+            },
+            "userscript:4530:20 | anonymous | 1500ms": {
+              "created": 0,
+              "fired": 10,
+              "active": 1,
+              "callbackMs": 1.2,
+              "maxCallbackMs": 0.8000000000465661
+            }
+          }
+        },
+        "timeouts": {
+          "created": 9,
+          "fired": 9,
+          "active": 1,
+          "callbackMs": 0.8,
+          "maxCallbackMs": 103.0999999998603,
+          "bySite": {
+            "userscript:unknown | anonymous | 500ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.8999999999068677
+            },
+            "userscript:4530:20 | anonymous | 240ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:4530:20 | anonymous | 0ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 1
+            },
+            "userscript:4530:20 | anonymous | 100ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.5
+            },
+            "userscript:4530:20 | anonymous | 1000ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 103.0999999998603
+            },
+            "userscript:4530:20 | anonymous | 220ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:11290:29 | anonymous | 100ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.4000000001396984
+            },
+            "userscript:102:40 | anonymous | 1500ms": {
+              "created": 9,
+              "fired": 9,
+              "active": 1,
+              "callbackMs": 0.8,
+              "maxCallbackMs": 0.19999999995343387
+            },
+            "userscript:110:71 | anonymous | 120ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:110:71 | anonymous | 80ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.8999999999068677
+            },
+            "userscript:110:71 | anonymous | 40ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.10000000009313226
+            },
+            "userscript:102:40 | anonymous | 100ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.6000000000931323
+            },
+            "userscript:102:40 | anonymous | 0ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.5
+            }
+          }
+        },
+        "raf": {
+          "created": 9,
+          "fired": 9,
+          "active": 0,
+          "callbackMs": 8.4,
+          "maxCallbackMs": 29.800000000046566,
+          "bySite": {
+            "userscript:4530:20 | anonymous": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 9.300000000046566
+            },
+            "userscript:85:40 | anonymous": {
+              "created": 9,
+              "fired": 9,
+              "active": 0,
+              "callbackMs": 8.4,
+              "maxCallbackMs": 27.600000000093132
+            },
+            "userscript:110:71 | anonymous": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 29.800000000046566
+            }
+          }
+        }
+      },
+      "observers": {
+        "created": 0,
+        "observeCalls": 0,
+        "callbacks": 0,
+        "records": 0,
+        "callbackMs": 0,
+        "writeCallbacks": 0,
+        "writeFollowups": 0,
+        "bySite": {
+          "userscript:17000:33": {
+            "created": 0,
+            "observeCalls": 0,
+            "callbacks": 0,
+            "records": 0,
+            "callbackMs": 0,
+            "writeCallbacks": 0,
+            "writeFollowups": 0,
+            "targets": {
+              "body": 0
+            }
+          },
+          "userscript:4530:20": {
+            "created": 0,
+            "observeCalls": 0,
+            "callbacks": 0,
+            "records": 0,
+            "callbackMs": 0,
+            "writeCallbacks": 0,
+            "writeFollowups": 0,
+            "targets": {
+              "html": 0,
+              "#custom-bomb-locations-section": 0,
+              "body": 0,
+              "tbody": 0
+            }
+          },
+          "userscript:unknown": {
+            "created": 0,
+            "observeCalls": 0,
+            "callbacks": 0,
+            "records": 0,
+            "callbackMs": 0,
+            "writeCallbacks": 0,
+            "writeFollowups": 0,
+            "targets": {
+              "document": 0
+            }
+          },
+          "userscript:110:71": {
+            "created": 0,
+            "observeCalls": 0,
+            "callbacks": 0,
+            "records": 0,
+            "callbackMs": 0,
+            "writeCallbacks": 0,
+            "writeFollowups": 0,
+            "targets": {
+              "input": 0
+            }
+          },
+          "userscript:102:40": {
+            "created": 0,
+            "observeCalls": 0,
+            "callbacks": 0,
+            "records": 0,
+            "callbackMs": 0,
+            "writeCallbacks": 0,
+            "writeFollowups": 0,
+            "targets": {
+              "input": 0,
+              "body": 0
+            }
+          }
+        }
+      },
+      "queries": {
+        "calls": 293,
+        "durationMs": 11.8,
+        "resultCount": 380,
+        "bySite": {
+          "getElementsByTagName|document|script": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:186:7"
+          },
+          "querySelectorAll|document|select[data-testid=\"mines-count\"], input[type=\"range\"][min=\"1\"][max=\"24\"][step=\"1\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:17017:13"
+          },
+          "querySelector|document|[data-testid=\"bets-stats-profit\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:20606:9"
+          },
+          "querySelectorAll|document|[data-athr-display-currency],[data-athr-currency-snapshot=\"true\"],[data-fake-bet-modal=\"true\"],#balance-ui [data-currenc": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|#athr-wallet-balances-popover, .athr-wallet-balances-popover, #athr-all-balances-tooltip, .athr-all-balances-tooltip, [d": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.20000000018626451,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|element|.athr-brand-mark": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|element|.athr-launcher-logo-svg": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|.athr-theme-card[data-athr-theme-choice]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|#athr-vip-card, [data-athr-stake-profile-preview=\"true\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-athr-username-target], [data-athr-original-username], .athr-username-blur, .athr-username-rgb, .athr-username-glas": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.19999999995343387,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[title],[aria-label],[alt],[data-username],[data-user-name]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:16581:13"
+          },
+          "querySelectorAll|document|span.text-neutral-default.edge-typography-body-md-strong[data-ds-text=\"true\"], span.edge-typography-body-md-strong[data-": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.19999999995343387,
+            "resultCount": 0,
+            "site": "userscript:4518:29"
+          },
+          "querySelectorAll|document|[data-athr-username-target=\"true\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4518:29"
+          },
+          "querySelectorAll|document|#athr-coin-grid .athr-coin-btn, #athr-currency-select": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|element|#balance-ui-header": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4518:29"
+          },
+          "querySelectorAll|element|.athr-chip-btn": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:16534:9"
+          },
+          "querySelector|element|.athr-brand-subtitle": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|button[data-testid=\"coin-toggle\"], button[data-testid^=\"coin-toggle-currency-\"], button[data-currency-code], button[data": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|svg[data-ds-icon=\"ETH\"],svg[data-ds-icon=\"USDT\"],svg[data-ds-icon=\"USDC\"],svg[data-ds-icon=\"LTC\"],svg[data-ds-icon=\"XRP\"": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 4.699999999953434,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|document|#fake-bet-input": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|input[data-testid=\"profit-input\"]": {
+            "calls": 22,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|#scrollable > div > div.parent.svelte-1ka6h8w > div.ctainer.svelte-1axx8fn > div.layout-spacing.gap-6 > div.game-layout.": {
+            "calls": 22,
+            "durationMs": 0,
+            "maxMs": 2.5,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|input[readonly].input.spacing-expanded[type=\"text\"], input[readonly][autocomplete=\"on\"].input.spacing-expanded": {
+            "calls": 22,
+            "durationMs": 0.4,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 22,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-testid=\"modal-wallet\"], [data-modal-card=\"true\"], [role=\"dialog\"], .rounded-md.bg-cover, #svelte > div.fixed.left-": {
+            "calls": 44,
+            "durationMs": 6.7,
+            "maxMs": 5.399999999906868,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|button[data-testid^=\"coin-toggle-currency-\"], button[data-currency-code], [role=\"option\"][data-currency-code], button[da": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.19999999995343387,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-athr-unsupported-currency]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-athr-wallet-overview-section]": {
+            "calls": 22,
+            "durationMs": 0.4,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|document|tr[data-bet-index]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|table": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|tr[data-bet-index]": {
+            "calls": 8,
+            "durationMs": 0.2,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|section.section": {
+            "calls": 8,
+            "durationMs": 0.3,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-testid=\"notification\"]": {
+            "calls": 10,
+            "durationMs": 1,
+            "maxMs": 0.8000000000465661,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|element|select[data-testid=\"mines-count\"], input[type=\"range\"][min=\"1\"][max=\"24\"][step=\"1\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|element|[data-athr-display-currency],[data-athr-currency-snapshot=\"true\"],[data-fake-bet-modal=\"true\"],#balance-ui [data-currenc": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.20000000018626451,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|element|button[data-testid^=\"coin-toggle-currency-\"],button[data-testid=\"cashout-button\"],[role=\"dialog\"],[role=\"listbox\"],[role": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|document|[role=\"dialog\"], [data-testid*=\"modal\"], [data-modal-card=\"true\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|[role=\"tooltip\"] .tooltip-content,.tooltip:not(.tooltip-wrapper) > .tooltip-content,.tooltip-content": {
+            "calls": 22,
+            "durationMs": 1,
+            "maxMs": 0.19999999995343387,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|.game-result-wrap[data-athr-currency-snapshot=\"true\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|document|input[data-testid=\"input-game-amount\"]": {
+            "calls": 9,
+            "durationMs": 0.1,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 9,
+            "site": "userscript:102:40"
+          },
+          "querySelector|document|button[data-testid=\"cashout-button\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|#svelte > div.fixed.left-0, div.fixed.left-0": {
+            "calls": 22,
+            "durationMs": 0.8,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:85:40"
+          },
+          "querySelector|document|.input-wrap": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|input[data-testid=\"input-game-amount\"], #fake-bet-input, [data-tm-fake-wrapper=\"1\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|document|[data-modal-card=\"true\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|element|[data-testid=\"notification\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|document|[data-fake-gems=\"true\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|document|.grid-row.svelte-1wz9dhz[data-fake-gems=\"true\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|document|label": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|element|input": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|element|span[slot=\"label\"], [data-ds-text], span": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|element|input.input.spacing-expanded.svelte-dka04o": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|element|svg[data-ds-icon]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:10708:13"
+          },
+          "querySelector|element|span[title]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:10708:13"
+          },
+          "querySelector|element|button[data-testid^=\"coin-toggle-currency-\"], button[data-currency-code], [role=\"option\"][data-currency-code], button[da": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:16533:23"
+          },
+          "querySelectorAll|element|svg[data-ds-icon]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:16533:23"
+          },
+          "querySelectorAll|element|span[title]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:16533:23"
+          },
+          "querySelectorAll|element|[data-testid*=\"balance\" i], span[data-ds-text=\"true\"], .content span, span": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:10708:13"
+          },
+          "querySelector|element|svg": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:10708:13"
+          },
+          "querySelector|element|[data-tm-fake-wrapper=\"1\"]": {
+            "calls": 9,
+            "durationMs": 0.1,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 9,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|[data-tm-fake-wrapper=\"1\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|[data-athr-display-prefix=\"true\"], .athr-display-prefix": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|input[data-testid=\"input-game-amount\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|.input-content": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|.after-icon": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|input, svg": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:5298:30"
+          },
+          "querySelector|document|div[data-testid=\"conversion-amount\"] span[data-ds-text=\"true\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|span[title=\"eth\"],span[title=\"usdt\"],span[title=\"usdc\"],span[title=\"ltc\"],span[title=\"xrp\"],span[title=\"sol\"],span[title": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|svg[data-ds-icon=\"ETH\"],svg[data-ds-icon=\"USDT\"],svg[data-ds-icon=\"USDC\"],svg[data-ds-icon=\"LTC\"],svg[data-ds-icon=\"XRP\"": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|span[data-ds-text=\"true\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|[role=\"tooltip\"] .tooltip-content,.tooltip:not(.tooltip-wrapper) > .tooltip-content,.tooltip-content": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|button, [role=\"button\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|document|#tm-exact-press-style": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|button[data-testid=\"amount-halve\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|button": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|button[data-testid=\"amount-double\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|document|.input-button-wrap.svelte-dka04o": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|.athr-fiat-flag, .athr-display-prefix": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "getElementsByClassName|document|lottie": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:93:70"
+          },
+          "getElementsByClassName|document|bodymovin": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:93:70"
+          },
+          "querySelectorAll|element|th": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:85:40"
+          },
+          "querySelector|element|tbody": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:85:40"
+          },
+          "querySelectorAll|element|[data-athr-health-option]": {
+            "calls": 14,
+            "durationMs": 0.2,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 42,
+            "site": "userscript:20835:13"
+          },
+          "querySelector|element|#athr-health-status": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:20835:13"
+          },
+          "querySelector|element|#athr-health-queue": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:20835:13"
+          },
+          "querySelector|document|[data-testid=\"game-mines-board\"]": {
+            "calls": 7,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 7,
+            "site": "userscript:20846:36"
+          },
+          "querySelectorAll|document|[data-testid=\"mines-bet-preview\"]": {
+            "calls": 7,
+            "durationMs": 0.1,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:20859:50"
+          },
+          "querySelectorAll|document|button.fake-stake-loader-active": {
+            "calls": 7,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:20870:43"
+          },
+          "querySelector|document|[data-fake-gems-input]": {
+            "calls": 10,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 10,
+            "site": "userscript:20880:52"
+          },
+          "querySelectorAll|element|:scope > button.tile": {
+            "calls": 10,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 250,
+            "site": "userscript:20881:57"
+          },
+          "querySelector|element|button.tile": {
+            "calls": 7,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 7,
+            "site": "userscript:20881:225"
+          },
+          "querySelector|document|button[data-testid=\"bet-button\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|#fake-bet-input": {
+            "calls": 9,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 9,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|.athr-original-lottie-host": {
+            "calls": 1,
+            "durationMs": 0.1,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:unknown"
+          },
+          "querySelectorAll|document|svg": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 15,
+            "site": "userscript:unknown"
+          }
+        },
+        "documentCalls": 244
+      },
+      "layoutReads": {
+        "calls": 30,
+        "durationMs": 1.9,
+        "trackedWriteThenRead": 1,
+        "bySite": {
+          "getComputedStyle|userscript:110:71": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:10708:13": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:10708:13": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.4000000001396984,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:12541:13": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:12541:13": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:16559:21": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:16559:21": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:16535:9": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:16535:9": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:102:40": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:102:40": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:5231:17": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:5231:17": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.39999999990686774,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:14972:13": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:14972:13": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.4000000001396984,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:15089:17": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:15089:17": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:5301:45": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:5301:45": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:20881:121": {
+            "calls": 7,
+            "durationMs": 1.1,
+            "maxMs": 0.30000000004656613,
+            "trackedWriteThenRead": 1
+          },
+          "getComputedStyle|userscript:20881:158": {
+            "calls": 7,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:20881:254": {
+            "calls": 7,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:12542:13": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:12542:13": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:20854:71": {
+            "calls": 3,
+            "durationMs": 0.8,
+            "maxMs": 0.30000000004656613,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:20854:116": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:20855:117": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          }
+        }
+      },
+      "domMutations": {
+        "records": 0,
+        "addedNodes": 0,
+        "removedNodes": 0,
+        "childList": 0,
+        "attributes": 0,
+        "characterData": 0,
+        "attributeNames": {
+          "data-athr-theme": 0,
+          "data-athr-logo-hidden": 0,
+          "hidden": 0,
+          "aria-pressed": 0,
+          "style": 0,
+          "aria-expanded": 0,
+          "data-athr-wallet-replaced": 0,
+          "data-gems-listener-attached": 0,
+          "data-athr-native-currency": 0,
+          "data-athr-wallet-row": 0,
+          "data-athr-balance-slot": 0,
+          "data-athr-balance-rendered": 0,
+          "data-athr-active-currency": 0,
+          "data-tm-exact-overlay-applied": 0,
+          "type": 0,
+          "inputmode": 0,
+          "pattern": 0,
+          "autocomplete": 0,
+          "autocorrect": 0,
+          "autocapitalize": 0,
+          "spellcheck": 0,
+          "placeholder": 0,
+          "data-athr-input-wired": 0,
+          "id": 0,
+          "data-athr-display-mode": 0,
+          "data-athr-display-currency": 0,
+          "class": 0
+        }
+      },
+      "domWriteCalls": {
+        "total": 0,
+        "byKind": {
+          "node.textContent": 0,
+          "node.appendChild": 0,
+          "classList.toggle": 0,
+          "element.innerHTML": 0,
+          "classList.remove": 0,
+          "element.setAttribute": 0,
+          "style.setProperty": 0,
+          "element.removeAttribute": 0,
+          "node.removeChild": 0,
+          "classList.add": 0,
+          "node.insertBefore": 0,
+          "element.insertAdjacentElement": 0,
+          "element.replaceChildren": 0
+        }
+      },
+      "longTasks": {
+        "count": 0,
+        "durationMs": 0,
+        "maxMs": 560
+      }
+    },
+    "animations": {
+      "activeWebAnimations": 2,
+      "totalWebAnimations": 3,
+      "lottieHosts": 0,
+      "svgs": 15,
+      "lottieGlobals": []
+    },
+    "pageMetrics": {
+      "Timestamp": 15.3744,
+      "TaskDuration": 1.7098,
+      "ScriptDuration": 0.0819,
+      "LayoutDuration": 0,
+      "RecalcStyleDuration": 0.3565,
+      "TaskOtherDuration": 1.1728,
+      "LayoutCount": 0,
+      "RecalcStyleCount": 232,
+      "JSHeapUsedSize": 87284,
+      "Nodes": 0,
+      "JSEventListeners": 0
+    }
+  },
+  "workload": {
+    "counters": {
+      "timers": {
+        "intervals": {
+          "created": 0,
+          "fired": 61,
+          "active": 8,
+          "callbackMs": 51.3,
+          "maxCallbackMs": 54.699999999953434,
+          "bySite": {
+            "userscript:20946:3 | scan | 2000ms": {
+              "created": 0,
+              "fired": 6,
+              "active": 1,
+              "callbackMs": 2.3,
+              "maxCallbackMs": 26
+            },
+            "userscript:186:7 | anonymous | 100ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.2999999998137355
+            },
+            "userscript:20510:5 | anonymous | 800ms": {
+              "created": 0,
+              "fired": 14,
+              "active": 1,
+              "callbackMs": 0.2,
+              "maxCallbackMs": 0.10000000009313226
+            },
+            "userscript:4530:20 | anonymous | 700ms": {
+              "created": 0,
+              "fired": 16,
+              "active": 1,
+              "callbackMs": 47.9,
+              "maxCallbackMs": 54.699999999953434
+            },
+            "userscript:4530:20 | anonymous | 60000ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 1,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:4530:20 | anonymous | 2000ms": {
+              "created": 0,
+              "fired": 18,
+              "active": 3,
+              "callbackMs": 0.5,
+              "maxCallbackMs": 3
+            },
+            "userscript:4530:20 | anonymous | 1500ms": {
+              "created": 0,
+              "fired": 7,
+              "active": 1,
+              "callbackMs": 0.4,
+              "maxCallbackMs": 0.8000000000465661
+            }
+          }
+        },
+        "timeouts": {
+          "created": 94,
+          "fired": 92,
+          "active": 1,
+          "callbackMs": 263.2,
+          "maxCallbackMs": 103.0999999998603,
+          "bySite": {
+            "userscript:unknown | anonymous | 500ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.8999999999068677
+            },
+            "userscript:4530:20 | anonymous | 240ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:4530:20 | anonymous | 0ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 1
+            },
+            "userscript:4530:20 | anonymous | 100ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.5
+            },
+            "userscript:4530:20 | anonymous | 1000ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 103.0999999998603
+            },
+            "userscript:4530:20 | anonymous | 220ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:11290:29 | anonymous | 100ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.4000000001396984
+            },
+            "userscript:102:40 | anonymous | 1500ms": {
+              "created": 7,
+              "fired": 7,
+              "active": 1,
+              "callbackMs": 0.8,
+              "maxCallbackMs": 0.19999999995343387
+            },
+            "userscript:110:71 | anonymous | 120ms": {
+              "created": 11,
+              "fired": 9,
+              "active": 0,
+              "callbackMs": 1.5,
+              "maxCallbackMs": 1
+            },
+            "userscript:110:71 | anonymous | 80ms": {
+              "created": 25,
+              "fired": 25,
+              "active": 0,
+              "callbackMs": 83,
+              "maxCallbackMs": 10.599999999860302
+            },
+            "userscript:110:71 | anonymous | 40ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.10000000009313226
+            },
+            "userscript:102:40 | anonymous | 100ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.6000000000931323
+            },
+            "userscript:102:40 | anonymous | 0ms": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0.5
+            },
+            "userscript:5828:37 | anonymous | 0ms": {
+              "created": 2,
+              "fired": 2,
+              "active": 0,
+              "callbackMs": 0.9,
+              "maxCallbackMs": 0.5
+            },
+            "userscript:5831:54 | anonymous | 90ms": {
+              "created": 3,
+              "fired": 3,
+              "active": 0,
+              "callbackMs": 6.9,
+              "maxCallbackMs": 6.099999999860302
+            },
+            "userscript:2926:14 | anonymous | 70ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 7.7,
+              "maxCallbackMs": 7.699999999953434
+            },
+            "userscript:2926:14 | anonymous | 160ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.6,
+              "maxCallbackMs": 0.6000000000931323
+            },
+            "userscript:2926:14 | anonymous | 320ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.4,
+              "maxCallbackMs": 0.4000000001396984
+            },
+            "userscript:2926:14 | anonymous | 520ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.5,
+              "maxCallbackMs": 0.5
+            },
+            "userscript:2929:7 | hide | 1600ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.1,
+              "maxCallbackMs": 0.09999999986030161
+            },
+            "userscript:19962:9 | anonymous | 600ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.3,
+              "maxCallbackMs": 0.30000000004656613
+            },
+            "userscript:20125:13 | anonymous | 600ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 0.1,
+              "maxCallbackMs": 0.10000000009313226
+            },
+            "userscript:20143:17 | anonymous | 0ms": {
+              "created": 1,
+              "fired": 1,
+              "active": 0,
+              "callbackMs": 4.9,
+              "maxCallbackMs": 4.899999999906868
+            },
+            "userscript:85:40 | anonymous | 64ms": {
+              "created": 27,
+              "fired": 27,
+              "active": 0,
+              "callbackMs": 23.6,
+              "maxCallbackMs": 4.5
+            },
+            "userscript:85:40 | anonymous | 360ms": {
+              "created": 3,
+              "fired": 3,
+              "active": 0,
+              "callbackMs": 3.7,
+              "maxCallbackMs": 3.2999999998137355
+            },
+            "userscript:102:40 | anonymous | 570ms": {
+              "created": 3,
+              "fired": 3,
+              "active": 0,
+              "callbackMs": 126.2,
+              "maxCallbackMs": 65.19999999995343
+            },
+            "userscript:183:7015 | anonymous | 0ms": {
+              "created": 3,
+              "fired": 3,
+              "active": 0,
+              "callbackMs": 0.1,
+              "maxCallbackMs": 0.10000000009313226
+            },
+            "userscript:85:40 | anonymous | 140ms": {
+              "created": 2,
+              "fired": 2,
+              "active": 0,
+              "callbackMs": 1.9,
+              "maxCallbackMs": 1
+            }
+          }
+        },
+        "raf": {
+          "created": 146,
+          "fired": 146,
+          "active": 0,
+          "callbackMs": 1270.9,
+          "maxCallbackMs": 101.5,
+          "bySite": {
+            "userscript:4530:20 | anonymous": {
+              "created": 0,
+              "fired": 0,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 9.300000000046566
+            },
+            "userscript:85:40 | anonymous": {
+              "created": 22,
+              "fired": 22,
+              "active": 0,
+              "callbackMs": 274,
+              "maxCallbackMs": 85.5
+            },
+            "userscript:110:71 | anonymous": {
+              "created": 29,
+              "fired": 29,
+              "active": 0,
+              "callbackMs": 808,
+              "maxCallbackMs": 101.5
+            },
+            "userscript:14684:26 | anonymous": {
+              "created": 3,
+              "fired": 3,
+              "active": 0,
+              "callbackMs": 19.5,
+              "maxCallbackMs": 9.5
+            },
+            "userscript:102:40 | c": {
+              "created": 3,
+              "fired": 3,
+              "active": 0,
+              "callbackMs": 0,
+              "maxCallbackMs": 0
+            },
+            "userscript:183:34598 | m": {
+              "created": 89,
+              "fired": 89,
+              "active": 0,
+              "callbackMs": 169.4,
+              "maxCallbackMs": 26.699999999953434
+            }
+          }
+        }
+      },
+      "observers": {
+        "created": 1,
+        "observeCalls": 1,
+        "callbacks": 333,
+        "records": 1684,
+        "callbackMs": 21,
+        "writeCallbacks": 45,
+        "writeFollowups": 44,
+        "bySite": {
+          "userscript:17000:33": {
+            "created": 0,
+            "observeCalls": 0,
+            "callbacks": 19,
+            "records": 77,
+            "callbackMs": 2,
+            "writeCallbacks": 0,
+            "writeFollowups": 0,
+            "targets": {
+              "body": 0
+            }
+          },
+          "userscript:4530:20": {
+            "created": 0,
+            "observeCalls": 0,
+            "callbacks": 284,
+            "records": 1500,
+            "callbackMs": 16.8,
+            "writeCallbacks": 44,
+            "writeFollowups": 44,
+            "targets": {
+              "html": 0,
+              "#custom-bomb-locations-section": 0,
+              "body": 0,
+              "tbody": 0
+            }
+          },
+          "userscript:unknown": {
+            "created": 0,
+            "observeCalls": 0,
+            "callbacks": 0,
+            "records": 0,
+            "callbackMs": 0,
+            "writeCallbacks": 0,
+            "writeFollowups": 0,
+            "targets": {
+              "document": 0
+            }
+          },
+          "userscript:110:71": {
+            "created": 0,
+            "observeCalls": 0,
+            "callbacks": 0,
+            "records": 0,
+            "callbackMs": 0,
+            "writeCallbacks": 0,
+            "writeFollowups": 0,
+            "targets": {
+              "input": 0
+            }
+          },
+          "userscript:102:40": {
+            "created": 0,
+            "observeCalls": 0,
+            "callbacks": 21,
+            "records": 79,
+            "callbackMs": 2,
+            "writeCallbacks": 1,
+            "writeFollowups": 0,
+            "targets": {
+              "input": 0,
+              "body": 0
+            }
+          },
+          "userscript:85:40": {
+            "created": 1,
+            "observeCalls": 1,
+            "callbacks": 9,
+            "records": 28,
+            "callbackMs": 0.2,
+            "writeCallbacks": 0,
+            "writeFollowups": 0,
+            "targets": {
+              "html": 1
+            }
+          }
+        }
+      },
+      "queries": {
+        "calls": 13651,
+        "durationMs": 863.7,
+        "resultCount": 22735,
+        "bySite": {
+          "getElementsByTagName|document|script": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:186:7"
+          },
+          "querySelectorAll|document|select[data-testid=\"mines-count\"], input[type=\"range\"][min=\"1\"][max=\"24\"][step=\"1\"]": {
+            "calls": 5,
+            "durationMs": 0.2,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 5,
+            "site": "userscript:17017:13"
+          },
+          "querySelector|document|[data-testid=\"bets-stats-profit\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:20606:9"
+          },
+          "querySelectorAll|document|[data-athr-display-currency],[data-athr-currency-snapshot=\"true\"],[data-fake-bet-modal=\"true\"],#balance-ui [data-currenc": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|#athr-wallet-balances-popover, .athr-wallet-balances-popover, #athr-all-balances-tooltip, .athr-all-balances-tooltip, [d": {
+            "calls": 59,
+            "durationMs": 18.7,
+            "maxMs": 3.199999999953434,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|element|.athr-brand-mark": {
+            "calls": 57,
+            "durationMs": 0.2,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|element|.athr-launcher-logo-svg": {
+            "calls": 57,
+            "durationMs": 0.8,
+            "maxMs": 0.6000000000931323,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|.athr-theme-card[data-athr-theme-choice]": {
+            "calls": 57,
+            "durationMs": 0.1,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 171,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|#athr-vip-card, [data-athr-stake-profile-preview=\"true\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-athr-username-target], [data-athr-original-username], .athr-username-blur, .athr-username-rgb, .athr-username-glas": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.19999999995343387,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[title],[aria-label],[alt],[data-username],[data-user-name]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:16581:13"
+          },
+          "querySelectorAll|document|span.text-neutral-default.edge-typography-body-md-strong[data-ds-text=\"true\"], span.edge-typography-body-md-strong[data-": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.19999999995343387,
+            "resultCount": 0,
+            "site": "userscript:4518:29"
+          },
+          "querySelectorAll|document|[data-athr-username-target=\"true\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4518:29"
+          },
+          "querySelectorAll|document|#athr-coin-grid .athr-coin-btn, #athr-currency-select": {
+            "calls": 40,
+            "durationMs": 3.2,
+            "maxMs": 1,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|element|#balance-ui-header": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4518:29"
+          },
+          "querySelectorAll|element|.athr-chip-btn": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 21,
+            "site": "userscript:16534:9"
+          },
+          "querySelector|element|.athr-brand-subtitle": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|button[data-testid=\"coin-toggle\"], button[data-testid^=\"coin-toggle-currency-\"], button[data-currency-code], button[data": {
+            "calls": 113,
+            "durationMs": 33.5,
+            "maxMs": 13.300000000046566,
+            "resultCount": 1243,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|svg[data-ds-icon=\"ETH\"],svg[data-ds-icon=\"USDT\"],svg[data-ds-icon=\"USDC\"],svg[data-ds-icon=\"LTC\"],svg[data-ds-icon=\"XRP\"": {
+            "calls": 192,
+            "durationMs": 570.6,
+            "maxMs": 37.60000000009313,
+            "resultCount": 3773,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|document|#fake-bet-input": {
+            "calls": 143,
+            "durationMs": 0.3,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 143,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|input[data-testid=\"profit-input\"]": {
+            "calls": 151,
+            "durationMs": 10.6,
+            "maxMs": 3.699999999953434,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|#scrollable > div > div.parent.svelte-1ka6h8w > div.ctainer.svelte-1axx8fn > div.layout-spacing.gap-6 > div.game-layout.": {
+            "calls": 151,
+            "durationMs": 1.2,
+            "maxMs": 2.5,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|input[readonly].input.spacing-expanded[type=\"text\"], input[readonly][autocomplete=\"on\"].input.spacing-expanded": {
+            "calls": 151,
+            "durationMs": 17.8,
+            "maxMs": 2.5,
+            "resultCount": 151,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-testid=\"modal-wallet\"], [data-modal-card=\"true\"], [role=\"dialog\"], .rounded-md.bg-cover, #svelte > div.fixed.left-": {
+            "calls": 348,
+            "durationMs": 107.8,
+            "maxMs": 27.700000000186265,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|button[data-testid^=\"coin-toggle-currency-\"], button[data-currency-code], [role=\"option\"][data-currency-code], button[da": {
+            "calls": 178,
+            "durationMs": 26.7,
+            "maxMs": 2,
+            "resultCount": 1780,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-athr-unsupported-currency]": {
+            "calls": 99,
+            "durationMs": 2.5,
+            "maxMs": 0.6999999999534339,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-athr-wallet-overview-section]": {
+            "calls": 125,
+            "durationMs": 0.9,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|document|tr[data-bet-index]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|table": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|tr[data-bet-index]": {
+            "calls": 6,
+            "durationMs": 0.2,
+            "maxMs": 0.19999999995343387,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|section.section": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelectorAll|document|[data-testid=\"notification\"]": {
+            "calls": 7,
+            "durationMs": 0.3,
+            "maxMs": 0.8000000000465661,
+            "resultCount": 0,
+            "site": "userscript:4530:20"
+          },
+          "querySelector|element|select[data-testid=\"mines-count\"], input[type=\"range\"][min=\"1\"][max=\"24\"][step=\"1\"]": {
+            "calls": 97,
+            "durationMs": 1.3,
+            "maxMs": 0.6999999999534339,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|element|[data-athr-display-currency],[data-athr-currency-snapshot=\"true\"],[data-fake-bet-modal=\"true\"],#balance-ui [data-currenc": {
+            "calls": 130,
+            "durationMs": 1.5,
+            "maxMs": 0.8000000000465661,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|element|button[data-testid^=\"coin-toggle-currency-\"],button[data-testid=\"cashout-button\"],[role=\"dialog\"],[role=\"listbox\"],[role": {
+            "calls": 40,
+            "durationMs": 0.3,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|document|[role=\"dialog\"], [data-testid*=\"modal\"], [data-modal-card=\"true\"]": {
+            "calls": 20,
+            "durationMs": 4.4,
+            "maxMs": 3,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|[role=\"tooltip\"] .tooltip-content,.tooltip:not(.tooltip-wrapper) > .tooltip-content,.tooltip-content": {
+            "calls": 105,
+            "durationMs": 11,
+            "maxMs": 1.2999999998137355,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|.game-result-wrap[data-athr-currency-snapshot=\"true\"]": {
+            "calls": 20,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|document|input[data-testid=\"input-game-amount\"]": {
+            "calls": 70,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 70,
+            "site": "userscript:102:40"
+          },
+          "querySelector|document|button[data-testid=\"cashout-button\"]": {
+            "calls": 31,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 30,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|#svelte > div.fixed.left-0, div.fixed.left-0": {
+            "calls": 46,
+            "durationMs": 5,
+            "maxMs": 1.1000000000931323,
+            "resultCount": 0,
+            "site": "userscript:85:40"
+          },
+          "querySelector|document|.input-wrap": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|input[data-testid=\"input-game-amount\"], #fake-bet-input, [data-tm-fake-wrapper=\"1\"]": {
+            "calls": 99,
+            "durationMs": 0.3,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|document|[data-modal-card=\"true\"]": {
+            "calls": 19,
+            "durationMs": 0.4,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|element|[data-testid=\"notification\"]": {
+            "calls": 62,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|document|[data-fake-gems=\"true\"]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:110:71"
+          },
+          "querySelector|document|.grid-row.svelte-1wz9dhz[data-fake-gems=\"true\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|document|label": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|element|input": {
+            "calls": 66,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 66,
+            "site": "userscript:110:71"
+          },
+          "querySelectorAll|element|span[slot=\"label\"], [data-ds-text], span": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|element|input.input.spacing-expanded.svelte-dka04o": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "querySelector|element|svg[data-ds-icon]": {
+            "calls": 1456,
+            "durationMs": 2.8,
+            "maxMs": 0.9000000001396984,
+            "resultCount": 1456,
+            "site": "userscript:10708:13"
+          },
+          "querySelector|element|span[title]": {
+            "calls": 1456,
+            "durationMs": 0.5,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 1456,
+            "site": "userscript:10708:13"
+          },
+          "querySelector|element|button[data-testid^=\"coin-toggle-currency-\"], button[data-currency-code], [role=\"option\"][data-currency-code], button[da": {
+            "calls": 1580,
+            "durationMs": 19.2,
+            "maxMs": 15.199999999953434,
+            "resultCount": 0,
+            "site": "userscript:16533:23"
+          },
+          "querySelectorAll|element|svg[data-ds-icon]": {
+            "calls": 790,
+            "durationMs": 0.9,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 790,
+            "site": "userscript:16533:23"
+          },
+          "querySelectorAll|element|span[title]": {
+            "calls": 790,
+            "durationMs": 0.5,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 790,
+            "site": "userscript:16533:23"
+          },
+          "querySelectorAll|element|[data-testid*=\"balance\" i], span[data-ds-text=\"true\"], .content span, span": {
+            "calls": 849,
+            "durationMs": 3.6,
+            "maxMs": 1.3000000000465661,
+            "resultCount": 2547,
+            "site": "userscript:10708:13"
+          },
+          "querySelector|element|svg": {
+            "calls": 2553,
+            "durationMs": 0.3,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 855,
+            "site": "userscript:10708:13"
+          },
+          "querySelector|element|[data-tm-fake-wrapper=\"1\"]": {
+            "calls": 7,
+            "durationMs": 0,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 7,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|[data-tm-fake-wrapper=\"1\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|[data-athr-display-prefix=\"true\"], .athr-display-prefix": {
+            "calls": 66,
+            "durationMs": 1.3,
+            "maxMs": 0.8999999999068677,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|input[data-testid=\"input-game-amount\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|.input-content": {
+            "calls": 66,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|.after-icon": {
+            "calls": 66,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|input, svg": {
+            "calls": 132,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 66,
+            "site": "userscript:5298:30"
+          },
+          "querySelector|document|div[data-testid=\"conversion-amount\"] span[data-ds-text=\"true\"]": {
+            "calls": 7,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 7,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|span[title=\"eth\"],span[title=\"usdt\"],span[title=\"usdc\"],span[title=\"ltc\"],span[title=\"xrp\"],span[title=\"sol\"],span[title": {
+            "calls": 7,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|svg[data-ds-icon=\"ETH\"],svg[data-ds-icon=\"USDT\"],svg[data-ds-icon=\"USDC\"],svg[data-ds-icon=\"LTC\"],svg[data-ds-icon=\"XRP\"": {
+            "calls": 7,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|span[data-ds-text=\"true\"]": {
+            "calls": 7,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 7,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|[role=\"tooltip\"] .tooltip-content,.tooltip:not(.tooltip-wrapper) > .tooltip-content,.tooltip-content": {
+            "calls": 7,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|button, [role=\"button\"]": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelector|document|#tm-exact-press-style": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|button[data-testid=\"amount-halve\"]": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 3,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|button": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 396,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|button[data-testid=\"amount-double\"]": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 3,
+            "site": "userscript:102:40"
+          },
+          "querySelector|document|.input-button-wrap.svelte-dka04o": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|element|.athr-fiat-flag, .athr-display-prefix": {
+            "calls": 66,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:110:71"
+          },
+          "getElementsByClassName|document|lottie": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:93:70"
+          },
+          "getElementsByClassName|document|bodymovin": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:93:70"
+          },
+          "querySelectorAll|element|th": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:85:40"
+          },
+          "querySelector|element|tbody": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:85:40"
+          },
+          "querySelectorAll|element|[data-athr-health-option]": {
+            "calls": 12,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 36,
+            "site": "userscript:20835:13"
+          },
+          "querySelector|element|#athr-health-status": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:20835:13"
+          },
+          "querySelector|element|#athr-health-queue": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:20835:13"
+          },
+          "querySelector|document|[data-testid=\"game-mines-board\"]": {
+            "calls": 6,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 6,
+            "site": "userscript:20846:36"
+          },
+          "querySelectorAll|document|[data-testid=\"mines-bet-preview\"]": {
+            "calls": 6,
+            "durationMs": 0.1,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:20859:50"
+          },
+          "querySelectorAll|document|button.fake-stake-loader-active": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:20870:43"
+          },
+          "querySelector|document|[data-fake-gems-input]": {
+            "calls": 10,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 10,
+            "site": "userscript:20880:52"
+          },
+          "querySelectorAll|element|:scope > button.tile": {
+            "calls": 12,
+            "durationMs": 0.2,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 300,
+            "site": "userscript:20881:57"
+          },
+          "querySelector|element|button.tile": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 6,
+            "site": "userscript:20881:225"
+          },
+          "querySelector|document|button[data-testid=\"bet-button\"]": {
+            "calls": 44,
+            "durationMs": 3.7,
+            "maxMs": 1.5999999998603016,
+            "resultCount": 16,
+            "site": "userscript:102:40"
+          },
+          "querySelector|element|#fake-bet-input": {
+            "calls": 7,
+            "durationMs": 0.7,
+            "maxMs": 0.6999999999534339,
+            "resultCount": 7,
+            "site": "userscript:102:40"
+          },
+          "querySelectorAll|document|.athr-original-lottie-host": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:unknown"
+          },
+          "querySelectorAll|document|svg": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 15,
+            "site": "userscript:unknown"
+          },
+          "querySelectorAll|document|[data-testid=\"game-mines-board\"]": {
+            "calls": 153,
+            "durationMs": 3.6,
+            "maxMs": 1.1999999999534339,
+            "resultCount": 153,
+            "site": "userscript:18034:26"
+          },
+          "querySelectorAll|element|button[data-testid^=\"game-tile-\"], button.tile": {
+            "calls": 244,
+            "durationMs": 4.1,
+            "maxMs": 1.1999999999534339,
+            "resultCount": 6100,
+            "site": "userscript:18034:26"
+          },
+          "querySelectorAll|document|button[data-testid=\"coin-toggle-currency-btc\"], [data-currency-code=\"BTC\"], [data-currency-code=\"btc\"], [data-currency=\"": {
+            "calls": 5,
+            "durationMs": 0.8,
+            "maxMs": 0.19999999995343387,
+            "resultCount": 5,
+            "site": "userscript:2926:14"
+          },
+          "querySelectorAll|document|svg[data-ds-icon=\"BTC\"], span[title=\"btc\"]": {
+            "calls": 5,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 35,
+            "site": "userscript:2926:14"
+          },
+          "querySelector|document|.currencies": {
+            "calls": 2,
+            "durationMs": 0.1,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 2,
+            "site": "userscript:2926:14"
+          },
+          "querySelector|element|.game-result-wrap": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:18072:17"
+          },
+          "querySelector|element|.gem:not(.cover), .mine:not(.cover)": {
+            "calls": 150,
+            "durationMs": 0.1,
+            "maxMs": 0.09999999986030161,
+            "resultCount": 0,
+            "site": "userscript:18072:17"
+          },
+          "querySelector|element|[data-fake-stake-loader=\"true\"]": {
+            "calls": 8,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 4,
+            "site": "userscript:19962:9"
+          },
+          "querySelector|element|input[data-fake-gems-input=\"true\"]": {
+            "calls": 1,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 1,
+            "site": "userscript:19969:13"
+          },
+          "querySelector|element|div.game-result-wrap.athr-local-result": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:20033:50"
+          },
+          "querySelector|document|button.tile.mine img.effect[alt=\"mine effect\"][src]": {
+            "calls": 28,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:20036:26"
+          },
+          "querySelector|document|button.tile.mine > .mine[style*=\"background-image\"]": {
+            "calls": 28,
+            "durationMs": 0.2,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:20036:26"
+          },
+          "querySelector|element|[data-testid=\"tile-wiggle-layer\"]": {
+            "calls": 203,
+            "durationMs": 0.2,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 191,
+            "site": "userscript:20042:13"
+          },
+          "querySelectorAll|element|.contents > span, span[data-edge-text], span[data-ds-text=\"true\"], span[class*=\"edge-typography\"]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:20118:13"
+          },
+          "querySelectorAll|document|button[data-testid=\"manual-tab\"]": {
+            "calls": 1,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:20121:13"
+          },
+          "querySelectorAll|document|button[data-testid=\"auto-tab\"]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:20121:13"
+          },
+          "querySelector|document|button[data-testid=\"game-random-pick\"]": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:20124:13"
+          },
+          "querySelector|element|span": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 1,
+            "site": "userscript:20124:13"
+          },
+          "querySelector|element|.gem, .mine": {
+            "calls": 3,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 0,
+            "site": "userscript:85:40"
+          },
+          "querySelector|element|.cover": {
+            "calls": 3,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "resultCount": 3,
+            "site": "userscript:85:40"
+          },
+          "querySelector|element|:scope > .gem > .motion": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 3,
+            "site": "userscript:85:40"
+          },
+          "querySelector|element|.wiggle-layer": {
+            "calls": 12,
+            "durationMs": 0,
+            "maxMs": 0,
+            "resultCount": 0,
+            "site": "userscript:85:40"
+          }
+        },
+        "documentCalls": 2462
+      },
+      "layoutReads": {
+        "calls": 2813,
+        "durationMs": 139.1,
+        "trackedWriteThenRead": 308,
+        "bySite": {
+          "getComputedStyle|userscript:110:71": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:10708:13": {
+            "calls": 242,
+            "durationMs": 0.2,
+            "maxMs": 0.09999999986030161,
+            "trackedWriteThenRead": 44
+          },
+          "getBoundingClientRect|userscript:10708:13": {
+            "calls": 242,
+            "durationMs": 2,
+            "maxMs": 0.6999999999534339,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:12541:13": {
+            "calls": 110,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 20
+          },
+          "getBoundingClientRect|userscript:12541:13": {
+            "calls": 110,
+            "durationMs": 0.2,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:16559:21": {
+            "calls": 18,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:16559:21": {
+            "calls": 18,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:16535:9": {
+            "calls": 242,
+            "durationMs": 0.2,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 44
+          },
+          "getBoundingClientRect|userscript:16535:9": {
+            "calls": 242,
+            "durationMs": 2.2,
+            "maxMs": 0.7999999998137355,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:102:40": {
+            "calls": 38,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:102:40": {
+            "calls": 54,
+            "durationMs": 2.9,
+            "maxMs": 2.8999999999068677,
+            "trackedWriteThenRead": 16
+          },
+          "getComputedStyle|userscript:5231:17": {
+            "calls": 220,
+            "durationMs": 0.2,
+            "maxMs": 0.09999999986030161,
+            "trackedWriteThenRead": 40
+          },
+          "getBoundingClientRect|userscript:5231:17": {
+            "calls": 220,
+            "durationMs": 10.6,
+            "maxMs": 4.399999999906868,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:14972:13": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:14972:13": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.4000000001396984,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:15089:17": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:15089:17": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:5301:45": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:5301:45": {
+            "calls": 0,
+            "durationMs": 0,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:20881:121": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0.30000000004656613,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:20881:158": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:20881:254": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:12542:13": {
+            "calls": 110,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 20
+          },
+          "getBoundingClientRect|userscript:12542:13": {
+            "calls": 110,
+            "durationMs": 0.9,
+            "maxMs": 0.6999999999534339,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:20854:71": {
+            "calls": 6,
+            "durationMs": 0.6,
+            "maxMs": 0.30000000004656613,
+            "trackedWriteThenRead": 2
+          },
+          "getBoundingClientRect|userscript:20854:116": {
+            "calls": 6,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:20855:117": {
+            "calls": 6,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:18034:26": {
+            "calls": 7,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 2
+          },
+          "getComputedStyle|userscript:3106:17": {
+            "calls": 22,
+            "durationMs": 0.1,
+            "maxMs": 0.09999999986030161,
+            "trackedWriteThenRead": 4
+          },
+          "getBoundingClientRect|userscript:3106:17": {
+            "calls": 22,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:2925:14": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:2925:14": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:3107:17": {
+            "calls": 11,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 2
+          },
+          "getBoundingClientRect|userscript:3107:17": {
+            "calls": 11,
+            "durationMs": 64.8,
+            "maxMs": 64.80000000004657,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:3568:43": {
+            "calls": 11,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 2
+          },
+          "getBoundingClientRect|userscript:3568:43": {
+            "calls": 11,
+            "durationMs": 0.2,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:3569:39": {
+            "calls": 22,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 4
+          },
+          "getBoundingClientRect|userscript:3569:39": {
+            "calls": 22,
+            "durationMs": 0.1,
+            "maxMs": 0.09999999986030161,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:2926:14": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:2926:14": {
+            "calls": 2,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:3120:24": {
+            "calls": 12,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 2
+          },
+          "getBoundingClientRect|userscript:3120:24": {
+            "calls": 12,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:85:40": {
+            "calls": 7,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 4
+          },
+          "getBoundingClientRect|userscript:85:40": {
+            "calls": 40,
+            "durationMs": 8.4,
+            "maxMs": 2.5,
+            "trackedWriteThenRead": 22
+          },
+          "getComputedStyle|userscript:14690:17": {
+            "calls": 33,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 6
+          },
+          "getBoundingClientRect|userscript:14690:17": {
+            "calls": 33,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:14691:17": {
+            "calls": 33,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 6
+          },
+          "getBoundingClientRect|userscript:14691:17": {
+            "calls": 33,
+            "durationMs": 0.5,
+            "maxMs": 0.19999999995343387,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:5769:22": {
+            "calls": 132,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 24
+          },
+          "getBoundingClientRect|userscript:5769:22": {
+            "calls": 132,
+            "durationMs": 0.3,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:18064:30": {
+            "calls": 18,
+            "durationMs": 0.1,
+            "maxMs": 0.10000000009313226,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:18072:52": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:18088:26": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:18104:33": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:18112:17": {
+            "calls": 3,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:19953:9": {
+            "calls": 11,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 2
+          },
+          "getBoundingClientRect|userscript:19953:9": {
+            "calls": 11,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:19959:14": {
+            "calls": 23,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 5
+          },
+          "getBoundingClientRect|userscript:19959:14": {
+            "calls": 22,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getComputedStyle|userscript:19962:9": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 1
+          },
+          "getComputedStyle|userscript:19980:9": {
+            "calls": 12,
+            "durationMs": 1.6,
+            "maxMs": 1.6000000000931323,
+            "trackedWriteThenRead": 2
+          },
+          "getBoundingClientRect|userscript:19980:9": {
+            "calls": 12,
+            "durationMs": 4.1,
+            "maxMs": 4.099999999860302,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:19997:38": {
+            "calls": 1,
+            "durationMs": 0.2,
+            "maxMs": 0.19999999995343387,
+            "trackedWriteThenRead": 1
+          },
+          "getBoundingClientRect|userscript:20032:30": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:20033:31": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:20038:25": {
+            "calls": 50,
+            "durationMs": 6.5,
+            "maxMs": 2.4000000001396984,
+            "trackedWriteThenRead": 25
+          },
+          "getBoundingClientRect|userscript:20042:13": {
+            "calls": 1,
+            "durationMs": 0.1,
+            "maxMs": 0.09999999986030161,
+            "trackedWriteThenRead": 1
+          },
+          "getComputedStyle|userscript:20121:13": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 1
+          },
+          "getBoundingClientRect|userscript:20125:13": {
+            "calls": 1,
+            "durationMs": 20.4,
+            "maxMs": 20.399999999906868,
+            "trackedWriteThenRead": 1
+          },
+          "offsetWidth|userscript:20125:13": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:20126:13": {
+            "calls": 1,
+            "durationMs": 1.9,
+            "maxMs": 1.8999999999068677,
+            "trackedWriteThenRead": 1
+          },
+          "getBoundingClientRect|userscript:20133:35": {
+            "calls": 1,
+            "durationMs": 0,
+            "maxMs": 0,
+            "trackedWriteThenRead": 0
+          },
+          "getBoundingClientRect|userscript:17590:33": {
+            "calls": 9,
+            "durationMs": 9.1,
+            "maxMs": 6.899999999906868,
+            "trackedWriteThenRead": 4
+          }
+        }
+      },
+      "domMutations": {
+        "records": 7872,
+        "addedNodes": 76,
+        "removedNodes": 46,
+        "childList": 80,
+        "attributes": 7792,
+        "characterData": 0,
+        "attributeNames": {
+          "data-athr-theme": 114,
+          "data-athr-logo-hidden": 114,
+          "hidden": 6,
+          "aria-pressed": 208,
+          "style": 128,
+          "aria-expanded": 1,
+          "data-athr-wallet-replaced": 0,
+          "data-gems-listener-attached": 0,
+          "data-athr-native-currency": 2305,
+          "data-athr-wallet-row": 790,
+          "data-athr-balance-slot": 0,
+          "data-athr-balance-rendered": 59,
+          "data-athr-active-currency": 59,
+          "data-tm-exact-overlay-applied": 0,
+          "type": 29,
+          "inputmode": 0,
+          "pattern": 0,
+          "autocomplete": 0,
+          "autocorrect": 0,
+          "autocapitalize": 0,
+          "spellcheck": 0,
+          "placeholder": 0,
+          "data-athr-input-wired": 0,
+          "id": 0,
+          "data-athr-display-mode": 66,
+          "data-athr-display-currency": 66,
+          "class": 294,
+          "data-selected": 37,
+          "data-athr-bet-currency": 30,
+          "disabled": 38,
+          "data-test-action-enabled": 10,
+          "aria-busy": 8,
+          "data-test-action-bet": 2,
+          "data-fake-gems-input": 1,
+          "data-testid": 29,
+          "data-game-tile-index": 28,
+          "data-game-tile-status": 28,
+          "data-revealed": 31,
+          "data-test-action-cashout": 8,
+          "data-athr-original-class": 1,
+          "data-athr-random-styled": 1,
+          "data-bet-disabled": 8,
+          "clip-path": 3,
+          "transform": 1344,
+          "opacity": 98,
+          "fill": 606,
+          "fill-opacity": 45,
+          "d": 95,
+          "x1": 9,
+          "y1": 9,
+          "offset": 531,
+          "stop-color": 531,
+          "x2": 9,
+          "y2": 9,
+          "aria-disabled": 4
+        }
+      },
+      "domWriteCalls": {
+        "total": 8506,
+        "byKind": {
+          "node.textContent": 22,
+          "node.appendChild": 120,
+          "classList.toggle": 212,
+          "element.innerHTML": 59,
+          "classList.remove": 256,
+          "element.setAttribute": 7506,
+          "style.setProperty": 72,
+          "element.removeAttribute": 172,
+          "node.removeChild": 0,
+          "classList.add": 41,
+          "node.insertBefore": 39,
+          "element.insertAdjacentElement": 0,
+          "element.replaceChildren": 3,
+          "element.remove": 4
+        }
+      },
+      "longTasks": {
+        "count": 14,
+        "durationMs": 1459,
+        "maxMs": 560
+      }
+    },
+    "animations": {
+      "activeWebAnimations": 0,
+      "totalWebAnimations": 4,
+      "lottieHosts": 3,
+      "svgs": 21,
+      "lottieGlobals": []
+    },
+    "pageMetrics": {
+      "Timestamp": 10.7548,
+      "TaskDuration": 3.8432,
+      "ScriptDuration": 1.9669,
+      "LayoutDuration": 0.1181,
+      "RecalcStyleDuration": 0.2458,
+      "TaskOtherDuration": 1.3379,
+      "LayoutCount": 152,
+      "RecalcStyleCount": 382,
+      "JSHeapUsedSize": 2976176,
+      "Nodes": 1079,
+      "JSEventListeners": 7
+    }
+  },
+  "errors": [],
+  "interactionNotes": [
+    "#sudo-close-btn: locator.tap: Timeout 2500ms exceeded."
+  ],
+  "blockedRequestCount": 0,
+  "blockedRequests": []
+}
