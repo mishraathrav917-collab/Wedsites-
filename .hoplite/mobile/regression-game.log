@@ -1,0 +1,17 @@
+== .hoplite/animation-tools/mines-animations.cjs
+PASS: all 24 thresholds, stable phase, fetching, embedded gem/mine playback, one-shot cleanup, dimmed results, desktop/mobile grid, reduced motion, and modal isolation (original-file-animation-fixed.user.js)
+EXIT=0
+== .hoplite/animation-tools/mines-gameplay.cjs
+PASS cashout enables after a safe reveal
+PASS preselected tiles reveal sequentially after the animation
+PASS round cancellation clears pending preselected clicks
+PASS cashout stops remaining selections and credits one payout to the shared wallet
+PASS bomb hit stops the remaining preselected clicks
+EXIT=0
+== .hoplite/rework/selection-native.cjs
+{"cover":"rgb(51, 68, 90)","top":"rgb(144, 0, 255)","bottom":"rgb(91, 0, 163)"}
+PASS native layered tile selection/deselection on mobile touch
+EXIT=0
+== .hoplite/rework/wiggle-parity.cjs
+PASS progressive wiggle for 1-24 mines: 324 board states (195 wiggling), reference triggers/cadence preserved and strength increases to a safe cap; thresholds 1:10 2:10 3:9 4:9 5:8 6:8 7:8 8:7 9:7 10:6 11:6 12:5 13:5 14:5 15:4 16:4 17:3 18:3 19:3 20:2 21:2 22:2 23:1 24:none
+EXIT=0

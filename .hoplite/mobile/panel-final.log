@@ -1,0 +1,16 @@
+{
+ "errors": [],
+ "hostInsidePanel": true,
+ "hostAfterHeader": "balance-ui-header",
+ "floatingButton": false,
+ "overlayInDocument": false,
+ "editorInPanel": true,
+ "closeHidden": false,
+ "title": "Balance",
+ "chips": [],
+ "subtitle": "LOCAL DEMO · NOT REAL FUNDS",
+ "openWalletButton": false,
+ "hostWidth": 304,
+ "panelWidth": 330,
+ "overflowX": false
+}
