@@ -1,0 +1,6 @@
+page.evaluate: TypeError: installATHRV26WalletEditor requires the synchronous wallet bridge.
+    at installATHRV26WalletEditor (<anonymous>:23:11)
+    at eval (eval at evaluate (:370:30), <anonymous>:16:34)
+    at UtilityScript.evaluate (<anonymous>:372:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at run (/tmp/hoplite/workspace/.hoplite/mobile/ui-test.cjs:317:28)
