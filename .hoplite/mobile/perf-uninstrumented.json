@@ -1,0 +1,109 @@
+{
+  "script": {
+    "path": "original-file-animation-fixed.user.js",
+    "version": "5.11.1",
+    "bytes": 1642764
+  },
+  "setup": {
+    "page": "https://stake.ac/casino/games/mines",
+    "viewport": "390x844",
+    "deviceScaleFactor": 2.75,
+    "cpuThrottle": 4,
+    "idleMs": 15000,
+    "scenario": "bet",
+    "offline": true,
+    "instrumentation": false
+  },
+  "timingsMs": {
+    "navigationAndStartup": 1064,
+    "idle": 15045,
+    "workload": 7484,
+    "total": 23630
+  },
+  "startup": {
+    "counters": {},
+    "animations": {
+      "activeWebAnimations": 3,
+      "totalWebAnimations": 3,
+      "lottieHosts": 0,
+      "svgs": 14,
+      "lottieGlobals": []
+    },
+    "pageMetrics": {
+      "Timestamp": 2319.706267,
+      "TaskDuration": 0.713026,
+      "ScriptDuration": 0.111944,
+      "LayoutDuration": 0.051508,
+      "RecalcStyleDuration": 0.035165,
+      "TaskOtherDuration": 0.434198,
+      "LayoutCount": 9,
+      "RecalcStyleCount": 14,
+      "JSHeapUsedSize": 4761632,
+      "Nodes": 4723,
+      "JSEventListeners": 237
+    }
+  },
+  "idle": {
+    "counters": {},
+    "animations": {
+      "activeWebAnimations": 2,
+      "totalWebAnimations": 3,
+      "lottieHosts": 0,
+      "svgs": 15,
+      "lottieGlobals": []
+    },
+    "pageMetrics": {
+      "Timestamp": 15.0253,
+      "TaskDuration": 1.8693,
+      "ScriptDuration": 0.2878,
+      "LayoutDuration": 0.0006,
+      "RecalcStyleDuration": 0.3762,
+      "TaskOtherDuration": 1.2012,
+      "LayoutCount": 6,
+      "RecalcStyleCount": 311,
+      "JSHeapUsedSize": 643976,
+      "Nodes": 89,
+      "JSEventListeners": 23
+    }
+  },
+  "workload": {
+    "counters": {},
+    "animations": {
+      "activeWebAnimations": 0,
+      "totalWebAnimations": 4,
+      "lottieHosts": 3,
+      "svgs": 21,
+      "lottieGlobals": []
+    },
+    "pageMetrics": {
+      "Timestamp": 7.5002,
+      "TaskDuration": 3.1845,
+      "ScriptDuration": 1.769,
+      "LayoutDuration": 0.1059,
+      "RecalcStyleDuration": 0.2244,
+      "TaskOtherDuration": 0.937,
+      "LayoutCount": 150,
+      "RecalcStyleCount": 328,
+      "JSHeapUsedSize": 3604020,
+      "Nodes": 1075,
+      "JSEventListeners": 7
+    },
+    "uiState": {
+      "scriptActive": true,
+      "balancePanel": true,
+      "mobileLauncher": true,
+      "sudoFab": false,
+      "sudoBalanceModal": false,
+      "selectedTiles": 0,
+      "revealedTiles": 3,
+      "betControl": {
+        "testId": "cashout-button",
+        "disabled": false
+      }
+    }
+  },
+  "errors": [],
+  "interactionNotes": [],
+  "blockedRequestCount": 0,
+  "blockedRequests": []
+}
