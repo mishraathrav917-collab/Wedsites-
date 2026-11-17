@@ -1,0 +1,96 @@
+/* ==========================================================================
+   STAKE MINES TILE WIGGLE ANIMATION - COMPLETE STANDALONE CSS
+   Extracted from Popper Larp + Stake Svelte (svelte-1x9fqyl) + ATHR Fixed
+   ========================================================================== */
+
+/* 1. 4-Step Bounce & Tilt Wiggle Keyframes (Exact Stake svelte-1x9fqyl-wiggle) */
+@keyframes stakeTileWiggleAnimation {
+    0% {
+        transform: translate3d(calc(-1 * var(--wiggle-distance, 0.85px)), var(--wiggle-drop, 0.35px), 0)
+                   rotate(calc(-1 * var(--wiggle-angle, 0.65deg)));
+    }
+    25% {
+        transform: translate3d(0px, calc(-1 * var(--wiggle-lift, 0.55px)), 0)
+                   rotate(0deg);
+    }
+    50% {
+        transform: translate3d(var(--wiggle-distance, 0.85px), var(--wiggle-drop, 0.35px), 0)
+                   rotate(var(--wiggle-angle, 0.65deg));
+    }
+    75% {
+        transform: translate3d(0px, var(--wiggle-lift, 0.55px), 0)
+                   rotate(0deg);
+    }
+    100% {
+        transform: translate3d(calc(-1 * var(--wiggle-distance, 0.85px)), var(--wiggle-drop, 0.35px), 0)
+                   rotate(calc(-1 * var(--wiggle-angle, 0.65deg)));
+    }
+}
+
+/* 2. Original Popper Larp 2-Point Keyframe (Reference) */
+@keyframes popperLarpWiggle2Step {
+    0% {
+        transform: translate3d(calc(-1 * var(--wiggle-distance, 0.4px)), var(--wiggle-lift, 0.25px), 0)
+                   rotate(calc(-1 * var(--wiggle-angle, 0.315deg)));
+    }
+    50% {
+        transform: translate3d(var(--wiggle-distance, 0.4px), calc(-1 * var(--wiggle-drop, 0.1625px)), 0)
+                   rotate(var(--wiggle-angle, 0.315deg));
+    }
+    100% {
+        transform: translate3d(calc(-1 * var(--wiggle-distance, 0.4px)), var(--wiggle-lift, 0.25px), 0)
+                   rotate(calc(-1 * var(--wiggle-angle, 0.315deg)));
+    }
+}
+
+/* 3. Active Wiggle Layer Rule */
+.wiggle-layer.wiggling,
+[data-testid="tile-wiggle-layer"].wiggling,
+[data-testid="game-mines-board"] > button.tile.athr-wiggling .wiggle-layer {
+    animation: stakeTileWiggleAnimation var(--wiggle-duration, 226ms) ease-in-out var(--wiggle-delay, -148ms) infinite !important;
+    transform-origin: center center !important;
+    will-change: transform !important;
+}
+
+/* 4. Wiggle Layer & 3D Tile Cover Geometry */
+[data-testid="game-mines-board"] > button.tile {
+    position: relative !important;
+    overflow: visible !important;
+    border-radius: var(--edge-radius-md, 8px);
+}
+
+[data-testid="game-mines-board"] > button.tile .wiggle-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 3;
+}
+
+[data-testid="game-mines-board"] > button.tile .wiggle-layer > .cover {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    border-radius: var(--edge-radius-md, 8px);
+    animation-fill-mode: forwards;
+    background: var(--color-game-grey-400, rgb(47, 69, 83));
+    box-shadow: 0 var(--shadow, 0.3em) var(--color-game-grey-500, #213743);
+    transition-duration: var(--duration, 300ms);
+    transition-property: transform, background, box-shadow;
+    pointer-events: auto;
+}
+
+[data-testid="game-mines-board"] > button.tile .cover .tile-bottom,
+[data-testid="game-mines-board"] > button.tile .cover .tile-top {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+}
+
+[data-testid="game-mines-board"] > button.tile.idle:not(:disabled):not(.selected):hover .cover.idle {
+    background: var(--color-game-grey-300, #557086);
+    transform: translateY(var(--small-shadow, -0.15em));
+    box-shadow: 0 var(--tile-shadow-lg, 0.45em) var(--color-game-grey-500, #213743);
+}
