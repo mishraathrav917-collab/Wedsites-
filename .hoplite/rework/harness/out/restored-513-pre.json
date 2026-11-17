@@ -1,0 +1,1643 @@
+{
+  "script": "/tmp/hoplite/workspace/original-file-animation-fixed.user.js",
+  "label": "restored-513-pre",
+  "control": "range",
+  "errors": [
+    {
+      "source": "window.error",
+      "message": "Uncaught ReferenceError: grid is not defined",
+      "filename": "https://stake.ac/userscript.html?name=ATHR-Multi-Wallet-Mines.user.js",
+      "lineno": 18040,
+      "colno": 9,
+      "stack": "ReferenceError: grid is not defined\n    at resetBoardToIdleUnrevealed (https://stake.ac/userscript.html?name=ATHR-Multi-Wallet-Mines.user.js:18040:9)\n    at HTMLDocument.<anonymous> (https://stake.ac/userscript.html?name=ATHR-Multi-Wallet-Mines.user.js:18117:13)",
+      "step": "tap-board-to-reset",
+      "t": 1794936146907,
+      "healthRegexMatch": true,
+      "frames": [
+        {
+          "line": 18040,
+          "col": 9,
+          "src": "if (grid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {"
+        },
+        {
+          "line": 18040,
+          "col": 9,
+          "src": "if (grid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {"
+        },
+        {
+          "line": 18117,
+          "col": 13,
+          "src": "resetBoardToIdleUnrevealed();"
+        }
+      ],
+      "context": [
+        "  18038:         });",
+        "  18039:         resetWiggleAnimation();",
+        "> 18040:         if (grid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {",
+        "  18041:             grid.classList.remove('athr-grid-resetting');",
+        "  18042:             requestAnimationFrame(() => {"
+      ]
+    },
+    {
+      "source": "pageerror",
+      "message": "grid is not defined",
+      "stack": "ReferenceError: grid is not defined\n    at resetBoardToIdleUnrevealed (https://stake.ac/userscript.html?name=ATHR-Multi-Wallet-Mines.user.js:18040:9)\n    at HTMLDocument.<anonymous> (https://stake.ac/userscript.html?name=ATHR-Multi-Wallet-Mines.user.js:18117:13)",
+      "step": "tap-board-to-reset",
+      "t": 1794936146916,
+      "healthRegexMatch": false,
+      "frames": [
+        {
+          "line": 18040,
+          "col": 9,
+          "src": "if (grid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {"
+        },
+        {
+          "line": 18117,
+          "col": 13,
+          "src": "resetBoardToIdleUnrevealed();"
+        }
+      ],
+      "context": [
+        "  18038:         });",
+        "  18039:         resetWiggleAnimation();",
+        "> 18040:         if (grid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {",
+        "  18041:             grid.classList.remove('athr-grid-resetting');",
+        "  18042:             requestAnimationFrame(() => {"
+      ]
+    },
+    {
+      "source": "window.error",
+      "message": "Uncaught ReferenceError: grid is not defined",
+      "filename": "https://stake.ac/userscript.html?name=ATHR-Multi-Wallet-Mines.user.js",
+      "lineno": 18040,
+      "colno": 9,
+      "stack": "ReferenceError: grid is not defined\n    at resetBoardToIdleUnrevealed (https://stake.ac/userscript.html?name=ATHR-Multi-Wallet-Mines.user.js:18040:9)\n    at document.addEventListener.capture (https://stake.ac/userscript.html?name=ATHR-Multi-Wallet-Mines.user.js:18149:17)",
+      "step": "tap-board-to-reset-2",
+      "t": 1794936170614,
+      "healthRegexMatch": true,
+      "frames": [
+        {
+          "line": 18040,
+          "col": 9,
+          "src": "if (grid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {"
+        },
+        {
+          "line": 18040,
+          "col": 9,
+          "src": "if (grid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {"
+        },
+        {
+          "line": 18149,
+          "col": 17,
+          "src": "resetBoardToIdleUnrevealed();"
+        }
+      ],
+      "context": [
+        "  18038:         });",
+        "  18039:         resetWiggleAnimation();",
+        "> 18040:         if (grid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {",
+        "  18041:             grid.classList.remove('athr-grid-resetting');",
+        "  18042:             requestAnimationFrame(() => {"
+      ]
+    },
+    {
+      "source": "pageerror",
+      "message": "grid is not defined",
+      "stack": "ReferenceError: grid is not defined\n    at resetBoardToIdleUnrevealed (https://stake.ac/userscript.html?name=ATHR-Multi-Wallet-Mines.user.js:18040:9)\n    at document.addEventListener.capture (https://stake.ac/userscript.html?name=ATHR-Multi-Wallet-Mines.user.js:18149:17)",
+      "step": "tap-board-to-reset-2",
+      "t": 1794936170614,
+      "healthRegexMatch": false,
+      "frames": [
+        {
+          "line": 18040,
+          "col": 9,
+          "src": "if (grid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {"
+        },
+        {
+          "line": 18149,
+          "col": 17,
+          "src": "resetBoardToIdleUnrevealed();"
+        }
+      ],
+      "context": [
+        "  18038:         });",
+        "  18039:         resetWiggleAnimation();",
+        "> 18040:         if (grid && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {",
+        "  18041:             grid.classList.remove('athr-grid-resetting');",
+        "  18042:             requestAnimationFrame(() => {"
+      ]
+    }
+  ],
+  "dialogs": [],
+  "console": [],
+  "blocked": [],
+  "steps": [
+    {
+      "name": "goto",
+      "ms": 2722,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$0.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "fund-wallet-in-startup-modal",
+      "ms": 2806,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "close-tools-panel-initial",
+      "ms": 821,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "open-tools-launcher",
+      "ms": 993,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "open-settings",
+      "ms": 1062,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "close-tools-panel",
+      "ms": 788,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "set-bet-amount-10-usd",
+      "ms": 824,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-1",
+      "ms": 490,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 1,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-2",
+      "ms": 517,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 2,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-3",
+      "ms": 502,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 3,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-4",
+      "ms": 580,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 4,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-5",
+      "ms": 498,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 5,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-6",
+      "ms": 492,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 6,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-7",
+      "ms": 480,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 7,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-8",
+      "ms": 484,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 8,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-tile-9",
+      "ms": 484,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "idle-after-9-selected-3s",
+      "ms": 3006,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "unselect-tile-1",
+      "ms": 675,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 8,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "reselect-tile-1",
+      "ms": 674,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "assert-no-selection-sound",
+      "ms": 104,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "mines-slider-to-3",
+      "ms": 825,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "22",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "mines-slider-back-to-1",
+      "ms": 818,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "open-tools-wallet",
+      "ms": 1034,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "wallet-change-currency-ETH",
+      "ms": 618,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "wallet-apply",
+      "ms": 1444,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$3,500,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "wallet-change-local-INR-apply",
+      "ms": 1728,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$264.05",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "wallet-reopen-select-BTC-apply",
+      "ms": 2271,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "wallet-close-tools",
+      "ms": 743,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 9,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,000.00",
+        "gems": "24",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "press-bet",
+      "ms": 6182,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 2,
+        "gem": 7,
+        "mine": 0,
+        "revealed": 7,
+        "betButton": "cashout-button:Cashout",
+        "header": "$4,990.00",
+        "gems": "17",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "wait-auto-reveal-4s",
+      "ms": 4007,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 9,
+        "mine": 0,
+        "revealed": 9,
+        "betButton": "cashout-button:Cashout",
+        "header": "$4,990.00",
+        "gems": "15",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "press-cashout",
+      "ms": 2611,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 24,
+        "mine": 1,
+        "revealed": 9,
+        "betButton": "bet-button:Bet",
+        "header": "$5,005.47",
+        "gems": "15",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": true
+      }
+    },
+    {
+      "name": "tap-board-to-reset",
+      "ms": 1311,
+      "newErrors": 2,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,005.47",
+        "gems": "15",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": "Health needs your help: Script-related runtime error; export a report for review. No automatic reload was performed.Export reportDismiss",
+        "resultCard": false
+      }
+    },
+    {
+      "name": "reselect-3-tiles",
+      "ms": 1587,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 3,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$5,005.47",
+        "gems": "15",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": "Health needs your help: Script-related runtime error; export a report for review. No automatic reload was performed.Export reportDismiss",
+        "resultCard": false
+      }
+    },
+    {
+      "name": "press-bet-2",
+      "ms": 5130,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 3,
+        "mine": 0,
+        "revealed": 3,
+        "betButton": "cashout-button:Cashout",
+        "header": "$4,995.47",
+        "gems": "21",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": "Health needs your help: Script-related runtime error; export a report for review. No automatic reload was performed.Export reportDismiss",
+        "resultCard": false
+      }
+    },
+    {
+      "name": "manual-tiles-until-mine",
+      "ms": 15498,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 0,
+        "gem": 24,
+        "mine": 1,
+        "revealed": 17,
+        "betButton": "bet-button:Bet",
+        "header": "$4,995.47",
+        "gems": "8",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": "Health needs your help: Script-related runtime error; export a report for review. No automatic reload was performed.Export reportDismiss",
+        "resultCard": false
+      }
+    },
+    {
+      "name": "tap-board-to-reset-2",
+      "ms": 1565,
+      "newErrors": 2,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 1,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$4,995.47",
+        "gems": "8",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": "Health needs your help: Script-related runtime error; export a report for review. No automatic reload was performed.Export reportDismiss",
+        "resultCard": false
+      }
+    },
+    {
+      "name": "open-header-coin-toggle",
+      "ms": 1009,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 1,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet",
+        "header": "$4,995.47",
+        "gems": "8",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": "Health needs your help: Script-related runtime error; export a report for review. No automatic reload was performed.Export reportDismiss",
+        "resultCard": false
+      }
+    },
+    {
+      "name": "pick-header-currency-LTC",
+      "ms": 1461,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 1,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet (disabled)",
+        "header": "$0.00",
+        "gems": "8",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": "Health needs your help: Script-related runtime error; export a report for review. No automatic reload was performed.Export reportDismiss",
+        "resultCard": false
+      }
+    },
+    {
+      "name": "random-pick-click",
+      "ms": 983,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 1,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet (disabled)",
+        "header": "$0.00",
+        "gems": "8",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    },
+    {
+      "name": "bet-history-rows",
+      "ms": 605,
+      "newErrors": 0,
+      "failure": null,
+      "state": {
+        "active": true,
+        "tiles": 25,
+        "selected": 1,
+        "gem": 0,
+        "mine": 0,
+        "revealed": 0,
+        "betButton": "bet-button:Bet (disabled)",
+        "header": "$0.00",
+        "gems": "8",
+        "panel": true,
+        "launcher": true,
+        "fab": false,
+        "notice": null,
+        "resultCard": false
+      }
+    }
+  ],
+  "taps": [
+    {
+      "selector": "#athr-mobile-launcher",
+      "nth": 0,
+      "under": "span.athr-launcher-text",
+      "onTarget": true
+    },
+    {
+      "selector": "#sudo-set-btn",
+      "nth": 0,
+      "under": "button#sudo-set-btn",
+      "onTarget": true
+    },
+    {
+      "selector": "#balance-ui-minimize-btn",
+      "nth": 0,
+      "under": "svg",
+      "onTarget": true
+    },
+    {
+      "selector": "#athr-mobile-launcher",
+      "nth": 0,
+      "under": "span.athr-launcher-text",
+      "onTarget": true
+    },
+    {
+      "selector": "#balance-ui-settings-btn",
+      "nth": 0,
+      "under": "svg",
+      "onTarget": true
+    },
+    {
+      "selector": "#balance-ui-minimize-btn",
+      "nth": 0,
+      "under": "svg",
+      "onTarget": true
+    },
+    {
+      "selector": "#fake-bet-input",
+      "nth": 0,
+      "under": "input#fake-bet-input.input",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 0,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 1,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 2,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 3,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 4,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 5,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 6,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 7,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 8,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 0,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 0,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "#athr-mobile-launcher",
+      "nth": 0,
+      "under": "span.athr-launcher-text",
+      "onTarget": true
+    },
+    {
+      "selector": "#sudo-set-btn",
+      "nth": 0,
+      "under": "button#sudo-set-btn",
+      "onTarget": true
+    },
+    {
+      "selector": "#sudo-set-btn",
+      "nth": 0,
+      "under": "button#sudo-set-btn",
+      "onTarget": true
+    },
+    {
+      "selector": "#sudo-set-btn",
+      "nth": 0,
+      "under": "button#sudo-set-btn",
+      "onTarget": true
+    },
+    {
+      "selector": "#balance-ui-minimize-btn",
+      "nth": 0,
+      "under": "svg",
+      "onTarget": true
+    },
+    {
+      "selector": "button[data-testid=\"bet-button\"]",
+      "nth": 0,
+      "under": "span",
+      "onTarget": true
+    },
+    {
+      "selector": "button[data-testid=\"cashout-button\"]",
+      "nth": 0,
+      "under": "span",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"]",
+      "nth": 0,
+      "under": "div.divider",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 0,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 1,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 2,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "button[data-testid=\"bet-button\"]",
+      "nth": 0,
+      "under": "span",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 3,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 4,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 5,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 6,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 7,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 8,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 9,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 10,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 11,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 12,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 13,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 14,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 15,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"] > button.tile",
+      "nth": 16,
+      "under": "div.tile-top",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"game-mines-board\"]",
+      "nth": 0,
+      "under": "button.tile",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"coin-toggle\"]",
+      "nth": 0,
+      "under": "span.ds-body-md",
+      "onTarget": true
+    },
+    {
+      "selector": "[data-testid=\"coin-toggle-currency-ltc\"]",
+      "nth": 0,
+      "under": "button",
+      "onTarget": true
+    },
+    {
+      "selector": "button[data-testid=\"game-random-pick\"]",
+      "nth": 0,
+      "under": "button",
+      "onTarget": false
+    }
+  ],
+  "final": {
+    "active": true,
+    "tiles": 25,
+    "selected": 1,
+    "gem": 0,
+    "mine": 0,
+    "revealed": 0,
+    "betButton": "bet-button:Bet (disabled)",
+    "header": "$0.00",
+    "gems": "8",
+    "panel": true,
+    "launcher": true,
+    "fab": false,
+    "notice": null,
+    "resultCard": false
+  },
+  "health": {
+    "storedQueue": [
+      {
+        "code": "script-runtime-error",
+        "message": "Script-related runtime error; export a report for review",
+        "state": "needs-help",
+        "firstSeen": 1794936146907,
+        "lastSeen": 1794936170611,
+        "attempts": 0,
+        "lastAttempt": 0,
+        "occurrences": 2,
+        "diagnostic": {
+          "at": 1794936146907,
+          "path": "other-route",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "visualScale": 1
+          },
+          "runtime": {
+            "active": true,
+            "stopped": false,
+            "busy": false,
+            "initialized": true
+          },
+          "board": {
+            "tag": "div",
+            "classes": "svelte-board",
+            "testId": "game-mines-board",
+            "size": [
+              366,
+              366
+            ],
+            "styles": {
+              "display": "grid",
+              "visibility": "visible",
+              "width": "366px",
+              "height": "366px",
+              "transform": "none",
+              "opacity": "1",
+              "background-size": "auto",
+              "grid-template-columns": "64.7969px 64.7969px 64.7969px 64.7969px 64.8125px"
+            }
+          },
+          "wrapper": {
+            "tag": "div",
+            "classes": "game-wrap",
+            "testId": "game-mines",
+            "size": [
+              366,
+              366
+            ],
+            "styles": {
+              "display": "block",
+              "visibility": "visible",
+              "width": "366px",
+              "height": "366px",
+              "transform": "none",
+              "opacity": "1",
+              "background-size": "auto",
+              "grid-template-columns": "none"
+            }
+          },
+          "tileCount": 25,
+          "tiles": [
+            {
+              "tag": "button",
+              "classes": "tile idle svelte-1x9fqyl",
+              "testId": "game-tile-1",
+              "size": [
+                64.8,
+                62
+              ],
+              "styles": {
+                "display": "block",
+                "visibility": "visible",
+                "width": "64.7969px",
+                "height": "62px",
+                "transform": "none",
+                "opacity": "1",
+                "background-size": "auto",
+                "grid-template-columns": "none"
+              }
+            },
+            {
+              "tag": "button",
+              "classes": "tile idle svelte-1x9fqyl",
+              "testId": "game-tile-2",
+              "size": [
+                64.8,
+                62
+              ],
+              "styles": {
+                "display": "block",
+                "visibility": "visible",
+                "width": "64.7969px",
+                "height": "62px",
+                "transform": "none",
+                "opacity": "1",
+                "background-size": "auto",
+                "grid-template-columns": "none"
+              }
+            },
+            {
+              "tag": "button",
+              "classes": "tile idle svelte-1x9fqyl",
+              "testId": "game-tile-3",
+              "size": [
+                64.8,
+                62
+              ],
+              "styles": {
+                "display": "block",
+                "visibility": "visible",
+                "width": "64.7969px",
+                "height": "62px",
+                "transform": "none",
+                "opacity": "1",
+                "background-size": "auto",
+                "grid-template-columns": "none"
+              }
+            }
+          ],
+          "buttons": [
+            {
+              "tag": "button",
+              "classes": "svelte-bet athr-native-action-button",
+              "testId": "bet-button",
+              "size": [
+                342,
+                43
+              ],
+              "styles": {
+                "display": "block",
+                "visibility": "visible",
+                "width": "342px",
+                "height": "43px",
+                "transform": "none",
+                "opacity": "1",
+                "background-size": "auto",
+                "grid-template-columns": "none"
+              }
+            }
+          ],
+          "preview": null,
+          "popupGems": [],
+          "present": {
+            "nativeStyle": true,
+            "popupStyle": true,
+            "counter": true
+          }
+        },
+        "metadata": {
+          "kind": "error",
+          "line": 18040,
+          "column": 9
+        }
+      }
+    ],
+    "liveType": "object",
+    "liveQueue": [
+      {
+        "code": "script-runtime-error",
+        "message": "Script-related runtime error; export a report for review",
+        "state": "needs-help",
+        "firstSeen": 1794936146907,
+        "lastSeen": 1794936170611,
+        "attempts": 0,
+        "lastAttempt": 0,
+        "occurrences": 2,
+        "diagnostic": {
+          "at": 1794936146907,
+          "path": "other-route",
+          "viewport": {
+            "width": 390,
+            "height": 844,
+            "visualScale": 1
+          },
+          "runtime": {
+            "active": true,
+            "stopped": false,
+            "busy": false,
+            "initialized": true
+          },
+          "board": {
+            "tag": "div",
+            "classes": "svelte-board",
+            "testId": "game-mines-board",
+            "size": [
+              366,
+              366
+            ],
+            "styles": {
+              "display": "grid",
+              "visibility": "visible",
+              "width": "366px",
+              "height": "366px",
+              "transform": "none",
+              "opacity": "1",
+              "background-size": "auto",
+              "grid-template-columns": "64.7969px 64.7969px 64.7969px 64.7969px 64.8125px"
+            }
+          },
+          "wrapper": {
+            "tag": "div",
+            "classes": "game-wrap",
+            "testId": "game-mines",
+            "size": [
+              366,
+              366
+            ],
+            "styles": {
+              "display": "block",
+              "visibility": "visible",
+              "width": "366px",
+              "height": "366px",
+              "transform": "none",
+              "opacity": "1",
+              "background-size": "auto",
+              "grid-template-columns": "none"
+            }
+          },
+          "tileCount": 25,
+          "tiles": [
+            {
+              "tag": "button",
+              "classes": "tile idle svelte-1x9fqyl",
+              "testId": "game-tile-1",
+              "size": [
+                64.8,
+                62
+              ],
+              "styles": {
+                "display": "block",
+                "visibility": "visible",
+                "width": "64.7969px",
+                "height": "62px",
+                "transform": "none",
+                "opacity": "1",
+                "background-size": "auto",
+                "grid-template-columns": "none"
+              }
+            },
+            {
+              "tag": "button",
+              "classes": "tile idle svelte-1x9fqyl",
+              "testId": "game-tile-2",
+              "size": [
+                64.8,
+                62
+              ],
+              "styles": {
+                "display": "block",
+                "visibility": "visible",
+                "width": "64.7969px",
+                "height": "62px",
+                "transform": "none",
+                "opacity": "1",
+                "background-size": "auto",
+                "grid-template-columns": "none"
+              }
+            },
+            {
+              "tag": "button",
+              "classes": "tile idle svelte-1x9fqyl",
+              "testId": "game-tile-3",
+              "size": [
+                64.8,
+                62
+              ],
+              "styles": {
+                "display": "block",
+                "visibility": "visible",
+                "width": "64.7969px",
+                "height": "62px",
+                "transform": "none",
+                "opacity": "1",
+                "background-size": "auto",
+                "grid-template-columns": "none"
+              }
+            }
+          ],
+          "buttons": [
+            {
+              "tag": "button",
+              "classes": "svelte-bet athr-native-action-button",
+              "testId": "bet-button",
+              "size": [
+                342,
+                43
+              ],
+              "styles": {
+                "display": "block",
+                "visibility": "visible",
+                "width": "342px",
+                "height": "43px",
+                "transform": "none",
+                "opacity": "1",
+                "background-size": "auto",
+                "grid-template-columns": "none"
+              }
+            }
+          ],
+          "preview": null,
+          "popupGems": [],
+          "present": {
+            "nativeStyle": true,
+            "popupStyle": true,
+            "counter": true
+          }
+        },
+        "metadata": {
+          "kind": "error",
+          "line": 18040,
+          "column": 9
+        }
+      }
+    ]
+  },
+  "elapsedMs": 70459,
+  "caughtList": []
+}
