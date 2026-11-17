@@ -1,0 +1,10 @@
+{
+ "file": "original-file-animation-fixed.user.js",
+ "errors": [],
+ "notice": "Health needs your help: Several page reloads observed; origin cannot be determined by this monitor. No automatic reload was performed. Export reportDismiss",
+ "panelSummary": "Health · recovery queue",
+ "panelHasStatus": true,
+ "queue": [
+  "Several page reloads observed; origin cannot be determined by this monitor — needs-help (0/3)"
+ ]
+}
