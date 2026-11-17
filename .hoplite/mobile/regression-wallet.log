@@ -1,0 +1,15 @@
+== .hoplite/animation-tools/full-script-console.cjs
+{"errors":[],"active":true,"panels":1,"v26":0}
+EXIT=0
+== .hoplite/rework/wallet-interface.cjs
+PASS combined Tools panel with original v26 interface, native/USD inputs, dirty drafts, game debit/payout sync, precision, no legacy editor, mobile layout and clear wallets
+EXIT=0
+== .hoplite/rework/wallet-native.cjs
+PASS ATHR26 native ledger, 8-decimal precision, old-wallet migration, live rate invariance, frozen bet-rate debit/payout, cross-tab sync and reload
+EXIT=0
+== .hoplite/rework/all-currencies-test.cjs
+PASS all 22 coins + 75 local currencies: set balance, bet debit, payout, icon, name, precision and Tools-panel editor list/sync
+EXIT=0
+== .hoplite/mobile/currency-fixes.test.cjs
+PASS French native fiat toggle, JPY/INR selection, stale override removal, bridge preference, tooltip conversion, 22/75 catalogue, and local balance invariance
+EXIT=0

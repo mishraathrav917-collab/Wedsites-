@@ -1,0 +1,53 @@
+# mobile-release  (original-file-animation-fixed.user.js)  control=range  elapsed=72112ms
+page errors: 0 total, 0 distinct
+
+console warn/error: 0 total, 0 distinct
+
+steps:
+  goto                                 3077ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  fund-wallet-in-startup-modal         3886ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  close-tools-panel-initial             794ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  open-tools-launcher                  1163ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  open-settings                        1105ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  close-tools-panel                     827ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  set-bet-amount-10-usd                1086ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  tap-tile-1                            909ms err+0  sel=1 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  tap-tile-2                            663ms err+0  sel=2 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  tap-tile-3                            545ms err+0  sel=3 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  tap-tile-4                            729ms err+0  sel=4 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  tap-tile-5                            524ms err+0  sel=5 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  tap-tile-6                            540ms err+0  sel=6 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  tap-tile-7                            609ms err+0  sel=7 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  tap-tile-8                            493ms err+0  sel=8 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  tap-tile-9                            532ms err+0  sel=9 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  idle-after-9-selected-3s             3006ms err+0  sel=9 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  unselect-tile-1                       704ms err+0  sel=8 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  reselect-tile-1                       690ms err+0  sel=9 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  assert-no-selection-sound             106ms err+0  sel=9 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  mines-slider-to-3                     830ms err+0  sel=9 gem=0 mine=0 bet=bet-button:Bet gems=22 notice=no
+  mines-slider-back-to-1                825ms err+0  sel=9 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  open-tools-wallet                    2133ms err+0  sel=9 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  wallet-change-currency-ETH            622ms err+0  sel=9 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  wallet-apply                         1390ms err+0  sel=9 gem=0 mine=0 bet=bet-button:Bet (disabled) gems=24 notice=no
+  wallet-change-local-INR-apply        1699ms err+0  sel=9 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  wallet-reopen-select-BTC-apply       2118ms err+0  sel=9 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  wallet-close-tools                    745ms err+0  sel=9 gem=0 mine=0 bet=bet-button:Bet gems=24 notice=no
+  press-bet                            6346ms err+0  sel=2 gem=6 mine=0 bet=cashout-button:Cashout gems=18 notice=no
+  wait-auto-reveal-4s                  4006ms err+0  sel=0 gem=9 mine=0 bet=cashout-button:Cashout gems=15 notice=no
+  press-cashout                        2688ms err+0  sel=0 gem=24 mine=1 bet=bet-button:Bet gems=15 notice=no
+  tap-board-to-reset                   1416ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet gems=15 notice=no
+  reselect-3-tiles                     1687ms err+0  sel=3 gem=0 mine=0 bet=bet-button:Bet gems=15 notice=no
+  press-bet-2                          5160ms err+0  sel=0 gem=3 mine=0 bet=cashout-button:Cashout gems=21 notice=no
+  manual-tiles-until-mine              4682ms err+0  sel=0 gem=24 mine=1 bet=bet-button:Bet gems=19 notice=no
+  tap-board-to-reset-2                 1359ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet gems=19 notice=no
+  open-header-coin-toggle              1013ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet gems=19 notice=no
+  pick-header-currency-LTC             1462ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet (disabled) gems=19 notice=no
+  random-pick-click                     872ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet (disabled) gems=19 notice=no
+  bet-history-rows                      605ms err+0  sel=0 gem=0 mine=0 bet=bet-button:Bet (disabled) gems=19 notice=no
+
+taps not landing on target: [{"selector":"button[data-testid=\"game-random-pick\"]","nth":0,"under":"div.game-sidebar","onTarget":false}]
+
+final: {"active":true,"tiles":25,"selected":0,"gem":0,"mine":0,"revealed":0,"betButton":"bet-button:Bet (disabled)","header":"$0.00","gems":"19","panel":true,"launcher":true,"fab":false,"notice":null,"resultCard":false}
+health: {"storedQueue":[],"liveType":"object","liveQueue":[]}
+blocked requests: 0 ()
+full json: .hoplite/rework/harness/out/mobile-release.json
