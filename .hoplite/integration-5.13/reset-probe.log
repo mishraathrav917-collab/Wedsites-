@@ -1,0 +1,40 @@
+page.fill: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('#sudo-usd-input')
+    - locator resolved to <input step="any" value="0.00" type="number" placeholder="0.00" id="sudo-usd-input" class="athr-input-field"/>
+    - fill("5000")
+  - attempting fill action
+    2 × waiting for element to be visible, enabled and editable
+      - element is not visible
+    - retrying fill action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and editable
+      - element is not visible
+    - retrying fill action
+      - waiting 100ms
+    60 × waiting for element to be visible, enabled and editable
+       - element is not visible
+     - retrying fill action
+       - waiting 500ms
+
+    at /tmp/hoplite/workspace/.hoplite/rework/harness/mine-reset-probe.cjs:28:16 {
+  log: [
+    "  - waiting for locator('#sudo-usd-input')",
+    '    - locator resolved to <input step="any" value="0.00" type="number" placeholder="0.00" id="sudo-usd-input" class="athr-input-field"/>',
+    '    - fill("5000")',
+    '  - attempting fill action',
+    '    2 × waiting for element to be visible, enabled and editable',
+    '      - element is not visible',
+    '    - retrying fill action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and editable',
+    '      - element is not visible',
+    '    - retrying fill action',
+    '      - waiting 100ms',
+    '    60 × waiting for element to be visible, enabled and editable',
+    '       - element is not visible',
+    '     - retrying fill action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}
