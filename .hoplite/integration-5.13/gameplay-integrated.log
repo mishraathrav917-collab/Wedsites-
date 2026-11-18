@@ -1,0 +1,9 @@
+PASS cashout enables after a safe reveal
+PASS preselected tiles reveal sequentially after the animation
+PASS round cancellation clears pending preselected clicks
+PASS cashout stops remaining selections and credits one payout to the shared wallet
+PASS bomb hit stops the remaining preselected clicks
+DEBUG_GAMEPLAY {"clicks":[1,4,7],"nativeTileReplacements":0,"resultRerenders":3,"betIdChanged":1,"activeBetId":"1794936820565-lylld9y","nativeBetCalls":0,"errors":[]}
+PASS native ARIA-selected purple tiles reveal sequentially through replaced Svelte-style nodes
+PASS disabled native Bet does not start a local round; changed button identity does not cancel the active round
+PASS realistic mobile fixture has no uncaught runtime errors or external requests

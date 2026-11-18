@@ -1,0 +1,28 @@
+=== .hoplite/integration-5.13/animation-package-test.cjs
+PASS uploaded package 7500 mine/click/tile matrix cases, five-point wiggle, exact captured gem/mine bytes, captured 300ms reset and reduced motion
+EXIT=0
+=== .hoplite/rework/wallet-interface.cjs
+PASS combined Tools panel with original v26 interface, native/USD inputs, dirty drafts, game debit/payout sync, precision, no legacy editor, mobile layout and clear wallets
+EXIT=0
+=== .hoplite/rework/wallet-native.cjs
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 189361.62
+- 140000
+
+    at /tmp/hoplite/workspace/.hoplite/rework/wallet-native.cjs:14:9 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 189361.62,
+  expected: 140000,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+EXIT=1
+=== .hoplite/rework/all-currencies-test.cjs
+PASS all 22 coins + 75 local currencies: set balance, bet debit, payout, icon, name, precision and Tools-panel editor list/sync
+EXIT=0
+=== .hoplite/mobile/currency-fixes.test.cjs
+PASS French native fiat toggle, JPY/INR selection, stale override removal, bridge preference, tooltip conversion, 22/75 catalogue, and local balance invariance
+EXIT=0

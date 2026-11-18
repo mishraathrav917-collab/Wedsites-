@@ -1,0 +1,27 @@
+{
+ "errors": [],
+ "hostInsidePanel": true,
+ "hostAfterHeader": "balance-ui-header",
+ "floatingButton": false,
+ "overlayInDocument": false,
+ "editorInPanel": true,
+ "closeHidden": true,
+ "title": "ATHR PRO",
+ "chips": [
+  "🇮🇳 INR",
+  "₮ USDT",
+  "₿ BTC"
+ ],
+ "subtitle": "LOCAL DEMO · NOT REAL FUNDS",
+ "openWalletButton": false,
+ "hostWidth": 372,
+ "panelWidth": 374,
+ "panelHeight": 820,
+ "panelInsets": {
+  "top": "16px",
+  "bottom": "8px",
+  "minHeight": "0px",
+  "height": "820px"
+ },
+ "overflowX": false
+}
